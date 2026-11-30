@@ -1,9 +1,9 @@
 {
   "archive_coverage": 1.0,
-  "created_utc": "2026-11-23T22:03:31.592116+00:00",
-  "finished_games_in_catalog": 1483,
-  "forecastable_games": 1431,
-  "history_games": 1483,
+  "created_utc": "2026-11-30T23:25:24.851984+00:00",
+  "finished_games_in_catalog": 1531,
+  "forecastable_games": 1479,
+  "history_games": 1531,
   "missing_finished_games": 0,
   "note": "Fixed provisional 12% other-scorer bucket is applied equally to ALL methods for comparison; these are not calibrated live probabilities.",
   "production_champion": "opening-possession-v2-espn",
@@ -13,128 +13,128 @@
   "results": {
     "development": {
       "first_fg_empirical": {
-        "brier": 0.08284,
-        "lineup_misses": 151,
-        "log_loss": 2.40613,
-        "n": 858,
-        "top1": 0.08392,
-        "top3": 0.24825
+        "brier": 0.08279,
+        "lineup_misses": 155,
+        "log_loss": 2.40265,
+        "n": 887,
+        "top1": 0.08794,
+        "top3": 0.25705
       },
       "incumbent": {
-        "brier": 0.08274,
-        "lineup_misses": 151,
-        "log_loss": 2.40849,
-        "n": 858,
-        "top1": 0.0979,
-        "top3": 0.29487
+        "brier": 0.08265,
+        "lineup_misses": 155,
+        "log_loss": 2.40354,
+        "n": 887,
+        "top1": 0.10372,
+        "top3": 0.29763
       },
       "shot_allocation": {
-        "brier": 0.08266,
-        "lineup_misses": 151,
-        "log_loss": 2.40335,
-        "n": 858,
-        "top1": 0.1014,
-        "top3": 0.29604
+        "brier": 0.08256,
+        "lineup_misses": 155,
+        "log_loss": 2.39802,
+        "n": 887,
+        "top1": 0.10598,
+        "top3": 0.29876
       },
       "shot_x_fg": {
-        "brier": 0.08271,
-        "lineup_misses": 151,
-        "log_loss": 2.40523,
-        "n": 858,
-        "top1": 0.09907,
-        "top3": 0.29254
+        "brier": 0.08262,
+        "lineup_misses": 155,
+        "log_loss": 2.40031,
+        "n": 887,
+        "top1": 0.10372,
+        "top3": 0.29651
       },
       "uniform": {
-        "brier": 0.08223,
-        "lineup_misses": 151,
-        "log_loss": 2.37583,
-        "n": 858,
-        "top1": 0.07343,
-        "top3": 0.28671
+        "brier": 0.08224,
+        "lineup_misses": 155,
+        "log_loss": 2.37622,
+        "n": 887,
+        "top1": 0.07103,
+        "top3": 0.28185
       }
     },
     "test": {
       "first_fg_empirical": {
-        "brier": 0.08257,
-        "lineup_misses": 59,
-        "log_loss": 2.39374,
-        "n": 287,
-        "top1": 0.10453,
-        "top3": 0.24042
+        "brier": 0.08266,
+        "lineup_misses": 50,
+        "log_loss": 2.39962,
+        "n": 296,
+        "top1": 0.11486,
+        "top3": 0.26689
       },
       "incumbent": {
-        "brier": 0.08249,
-        "lineup_misses": 59,
-        "log_loss": 2.40309,
-        "n": 287,
-        "top1": 0.12195,
-        "top3": 0.31359
+        "brier": 0.08272,
+        "lineup_misses": 50,
+        "log_loss": 2.41405,
+        "n": 296,
+        "top1": 0.10811,
+        "top3": 0.31757
       },
       "shot_allocation": {
-        "brier": 0.08232,
-        "lineup_misses": 59,
-        "log_loss": 2.39309,
-        "n": 287,
-        "top1": 0.11847,
-        "top3": 0.29268
+        "brier": 0.08253,
+        "lineup_misses": 50,
+        "log_loss": 2.40348,
+        "n": 296,
+        "top1": 0.11824,
+        "top3": 0.29054
       },
       "shot_x_fg": {
-        "brier": 0.08233,
-        "lineup_misses": 59,
-        "log_loss": 2.39145,
-        "n": 287,
-        "top1": 0.12892,
-        "top3": 0.29617
+        "brier": 0.08254,
+        "lineup_misses": 50,
+        "log_loss": 2.40215,
+        "n": 296,
+        "top1": 0.12162,
+        "top3": 0.2973
       },
       "uniform": {
-        "brier": 0.08206,
-        "lineup_misses": 59,
-        "log_loss": 2.36666,
-        "n": 287,
-        "top1": 0.07666,
-        "top3": 0.23693
+        "brier": 0.08228,
+        "lineup_misses": 50,
+        "log_loss": 2.37803,
+        "n": 296,
+        "top1": 0.09122,
+        "top3": 0.25676
       }
     },
     "validation": {
       "first_fg_empirical": {
-        "brier": 0.08262,
-        "lineup_misses": 32,
-        "log_loss": 2.39259,
-        "n": 286,
-        "top1": 0.11189,
-        "top3": 0.36014
+        "brier": 0.08265,
+        "lineup_misses": 45,
+        "log_loss": 2.39465,
+        "n": 296,
+        "top1": 0.09122,
+        "top3": 0.31419
       },
       "incumbent": {
-        "brier": 0.08189,
-        "lineup_misses": 32,
-        "log_loss": 2.3454,
-        "n": 286,
-        "top1": 0.15035,
-        "top3": 0.35315
+        "brier": 0.08205,
+        "lineup_misses": 45,
+        "log_loss": 2.35341,
+        "n": 296,
+        "top1": 0.14189,
+        "top3": 0.33784
       },
       "shot_allocation": {
-        "brier": 0.08222,
-        "lineup_misses": 32,
-        "log_loss": 2.35997,
-        "n": 286,
-        "top1": 0.12238,
-        "top3": 0.33916
+        "brier": 0.0824,
+        "lineup_misses": 45,
+        "log_loss": 2.36937,
+        "n": 296,
+        "top1": 0.10473,
+        "top3": 0.32095
       },
       "shot_x_fg": {
-        "brier": 0.08217,
-        "lineup_misses": 32,
-        "log_loss": 2.35661,
-        "n": 286,
-        "top1": 0.14685,
-        "top3": 0.33566
+        "brier": 0.08229,
+        "lineup_misses": 45,
+        "log_loss": 2.36273,
+        "n": 296,
+        "top1": 0.13851,
+        "top3": 0.31757
       },
       "uniform": {
-        "brier": 0.08261,
-        "lineup_misses": 32,
-        "log_loss": 2.39572,
-        "n": 286,
-        "top1": 0.0979,
-        "top3": 0.26224
+        "brier": 0.08237,
+        "lineup_misses": 45,
+        "log_loss": 2.38327,
+        "n": 296,
+        "top1": 0.09797,
+        "top3": 0.25676
       }
     }
   },
