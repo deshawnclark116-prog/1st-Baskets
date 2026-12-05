@@ -3,113 +3,8 @@
   "games": [
     {
       "data_source": "espn_site_v2",
-      "game_id": "401909450",
-      "generated_at_utc": "2026-12-04T17:53:04.966298+00:00",
-      "historical_games_available": 1560,
-      "lineup_status": "projected",
-      "matchup": "PHI @ ATL",
-      "model": "opening-possession-v2-espn",
-      "predictions": [
-        {
-          "fg_probability": 0.4495,
-          "id": "4431678",
-          "name": "Tyrese Maxey",
-          "probability": 0.239,
-          "shot_share": 0.4681,
-          "team": "PHI",
-          "team_id": "20"
-        },
-        {
-          "fg_probability": 0.4985,
-          "id": "4701230",
-          "name": "Jalen Johnson",
-          "probability": 0.18715,
-          "shot_share": 0.3325,
-          "team": "ATL",
-          "team_id": "1"
-        },
-        {
-          "fg_probability": 0.4269,
-          "id": "5124612",
-          "name": "VJ Edgecombe",
-          "probability": 0.11915,
-          "shot_share": 0.246,
-          "team": "PHI",
-          "team_id": "20"
-        },
-        {
-          "fg_probability": 0.351,
-          "id": "4278039",
-          "name": "Nickeil Alexander-Walker",
-          "probability": 0.11403,
-          "shot_share": 0.2866,
-          "team": "ATL",
-          "team_id": "1"
-        },
-        {
-          "fg_probability": 0.4677,
-          "id": "4432446",
-          "name": "Jabari Walker",
-          "probability": 0.0883,
-          "shot_share": 0.1692,
-          "team": "PHI",
-          "team_id": "20"
-        },
-        {
-          "fg_probability": 0.4399,
-          "id": "4869342",
-          "name": "Dyson Daniels",
-          "probability": 0.07973,
-          "shot_share": 0.161,
-          "team": "ATL",
-          "team_id": "1"
-        },
-        {
-          "fg_probability": 0.4871,
-          "id": "4431680",
-          "name": "Onyeka Okongwu",
-          "probability": 0.07627,
-          "shot_share": 0.1418,
-          "team": "ATL",
-          "team_id": "1"
-        },
-        {
-          "fg_probability": 0.4055,
-          "id": "5149077",
-          "name": "Kingston Flemings",
-          "probability": 0.03555,
-          "shot_share": 0.0783,
-          "team": "ATL",
-          "team_id": "1"
-        },
-        {
-          "fg_probability": 0.4692,
-          "id": "2581018",
-          "name": "Kentavious Caldwell-Pope",
-          "probability": 0.03252,
-          "shot_share": 0.0585,
-          "team": "PHI",
-          "team_id": "20"
-        },
-        {
-          "fg_probability": 0.413,
-          "id": "5105637",
-          "name": "Adem Bona",
-          "probability": 0.0283,
-          "shot_share": 0.0582,
-          "team": "PHI",
-          "team_id": "20"
-        }
-      ],
-      "quality": "watchlist_only",
-      "simulations": 40000,
-      "tip_home_probability": 0.5,
-      "tipoff_utc": "2026-12-05T00:00:00+00:00"
-    },
-    {
-      "data_source": "espn_site_v2",
       "game_id": "401909451",
-      "generated_at_utc": "2026-12-04T17:53:04.966298+00:00",
+      "generated_at_utc": "2026-12-05T00:52:35.468154+00:00",
       "historical_games_available": 1560,
       "lineup_status": "projected",
       "matchup": "SA @ DAL",
@@ -210,9 +105,219 @@
       "simulations": 40000,
       "tip_home_probability": 0.5,
       "tipoff_utc": "2026-12-05T02:30:00+00:00"
+    },
+    {
+      "data_source": "espn_site_v2",
+      "game_id": "401909452",
+      "generated_at_utc": "2026-12-05T00:52:35.468154+00:00",
+      "historical_games_available": 1560,
+      "lineup_status": "projected",
+      "matchup": "BOS @ DET",
+      "model": "opening-possession-v2-espn",
+      "predictions": [
+        {
+          "fg_probability": 0.4814,
+          "id": "4251",
+          "name": "Paul George",
+          "probability": 0.18762,
+          "shot_share": 0.3487,
+          "team": "BOS",
+          "team_id": "2"
+        },
+        {
+          "fg_probability": 0.4594,
+          "id": "3908845",
+          "name": "John Collins",
+          "probability": 0.14893,
+          "shot_share": 0.2932,
+          "team": "DET",
+          "team_id": "8"
+        },
+        {
+          "fg_probability": 0.4397,
+          "id": "4065648",
+          "name": "Jayson Tatum",
+          "probability": 0.13525,
+          "shot_share": 0.2772,
+          "team": "BOS",
+          "team_id": "2"
+        },
+        {
+          "fg_probability": 0.4396,
+          "id": "3078576",
+          "name": "Derrick White",
+          "probability": 0.1055,
+          "shot_share": 0.2145,
+          "team": "BOS",
+          "team_id": "2"
+        },
+        {
+          "fg_probability": 0.4705,
+          "id": "4395702",
+          "name": "Isaiah Joe",
+          "probability": 0.09538,
+          "shot_share": 0.188,
+          "team": "DET",
+          "team_id": "8"
+        },
+        {
+          "fg_probability": 0.395,
+          "id": "5107199",
+          "name": "Daniss Jenkins",
+          "probability": 0.0859,
+          "shot_share": 0.194,
+          "team": "DET",
+          "team_id": "8"
+        },
+        {
+          "fg_probability": 0.4116,
+          "id": "3157465",
+          "name": "Duncan Robinson",
+          "probability": 0.0792,
+          "shot_share": 0.1762,
+          "team": "DET",
+          "team_id": "8"
+        },
+        {
+          "fg_probability": 0.4836,
+          "id": "4684742",
+          "name": "Ausar Thompson",
+          "probability": 0.0787,
+          "shot_share": 0.1485,
+          "team": "DET",
+          "team_id": "8"
+        },
+        {
+          "fg_probability": 0.5304,
+          "id": "4397424",
+          "name": "Neemias Queta",
+          "probability": 0.05267,
+          "shot_share": 0.0909,
+          "team": "BOS",
+          "team_id": "2"
+        },
+        {
+          "fg_probability": 0.4144,
+          "id": "4683689",
+          "name": "Jordan Walsh",
+          "probability": 0.03085,
+          "shot_share": 0.0687,
+          "team": "BOS",
+          "team_id": "2"
+        }
+      ],
+      "quality": "watchlist_only",
+      "simulations": 40000,
+      "tip_home_probability": 0.5,
+      "tipoff_utc": "2026-12-06T00:30:00+00:00"
+    },
+    {
+      "data_source": "espn_site_v2",
+      "game_id": "401909453",
+      "generated_at_utc": "2026-12-05T00:52:35.468154+00:00",
+      "historical_games_available": 1560,
+      "lineup_status": "projected",
+      "matchup": "MEM @ POR",
+      "model": "opening-possession-v2-espn",
+      "predictions": [
+        {
+          "fg_probability": 0.5086,
+          "id": "4683021",
+          "name": "Deni Avdija",
+          "probability": 0.14965,
+          "shot_share": 0.2774,
+          "team": "POR",
+          "team_id": "22"
+        },
+        {
+          "fg_probability": 0.4065,
+          "id": "4431736",
+          "name": "Toumani Camara",
+          "probability": 0.14025,
+          "shot_share": 0.3244,
+          "team": "POR",
+          "team_id": "22"
+        },
+        {
+          "fg_probability": 0.5121,
+          "id": "5112087",
+          "name": "Jaylen Wells",
+          "probability": 0.132,
+          "shot_share": 0.2431,
+          "team": "MEM",
+          "team_id": "29"
+        },
+        {
+          "fg_probability": 0.4808,
+          "id": "5105565",
+          "name": "Donovan Clingan",
+          "probability": 0.13145,
+          "shot_share": 0.2611,
+          "team": "POR",
+          "team_id": "22"
+        },
+        {
+          "fg_probability": 0.4686,
+          "id": "4903027",
+          "name": "Cedric Coward",
+          "probability": 0.12737,
+          "shot_share": 0.2573,
+          "team": "MEM",
+          "team_id": "29"
+        },
+        {
+          "fg_probability": 0.5363,
+          "id": "4600663",
+          "name": "Zach Edey",
+          "probability": 0.11432,
+          "shot_share": 0.1983,
+          "team": "MEM",
+          "team_id": "29"
+        },
+        {
+          "fg_probability": 0.44,
+          "id": "4065733",
+          "name": "Ty Jerome",
+          "probability": 0.08165,
+          "shot_share": 0.1754,
+          "team": "MEM",
+          "team_id": "29"
+        },
+        {
+          "fg_probability": 0.4851,
+          "id": "4594326",
+          "name": "Kris Murray",
+          "probability": 0.06385,
+          "shot_share": 0.1259,
+          "team": "MEM",
+          "team_id": "29"
+        },
+        {
+          "fg_probability": 0.3918,
+          "id": "5081727",
+          "name": "Sidy Cissoko",
+          "probability": 0.03785,
+          "shot_share": 0.0929,
+          "team": "POR",
+          "team_id": "22"
+        },
+        {
+          "fg_probability": 0.4565,
+          "id": "4279888",
+          "name": "Ja Morant",
+          "probability": 0.0216,
+          "shot_share": 0.0442,
+          "team": "POR",
+          "team_id": "22"
+        }
+      ],
+      "quality": "watchlist_only",
+      "simulations": 40000,
+      "tip_home_probability": 0.5,
+      "tipoff_utc": "2026-12-06T03:00:00+00:00"
     }
   ],
-  "generated_at_utc": "2026-12-04T17:53:04.966298+00:00",
+  "generated_at_utc": "2026-12-05T00:52:35.468154+00:00",
   "model": "opening-possession-v2-espn",
   "skipped": [],
   "version": "0.1.0"
