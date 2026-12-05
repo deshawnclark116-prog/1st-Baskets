@@ -3,114 +3,9 @@
   "games": [
     {
       "data_source": "espn_site_v2",
-      "game_id": "401909451",
-      "generated_at_utc": "2026-12-05T00:52:35.468154+00:00",
-      "historical_games_available": 1560,
-      "lineup_status": "projected",
-      "matchup": "SA @ DAL",
-      "model": "opening-possession-v2-espn",
-      "predictions": [
-        {
-          "fg_probability": 0.4314,
-          "id": "5041939",
-          "name": "Cooper Flagg",
-          "probability": 0.20422,
-          "shot_share": 0.4258,
-          "team": "DAL",
-          "team_id": "6"
-        },
-        {
-          "fg_probability": 0.5085,
-          "id": "5104157",
-          "name": "Victor Wembanyama",
-          "probability": 0.1629,
-          "shot_share": 0.2892,
-          "team": "SA",
-          "team_id": "24"
-        },
-        {
-          "fg_probability": 0.4155,
-          "id": "4395630",
-          "name": "Devin Vassell",
-          "probability": 0.12215,
-          "shot_share": 0.263,
-          "team": "SA",
-          "team_id": "24"
-        },
-        {
-          "fg_probability": 0.4317,
-          "id": "6442",
-          "name": "Kyrie Irving",
-          "probability": 0.10675,
-          "shot_share": 0.2225,
-          "team": "DAL",
-          "team_id": "6"
-        },
-        {
-          "fg_probability": 0.4806,
-          "id": "4066259",
-          "name": "De'Aaron Fox",
-          "probability": 0.0965,
-          "shot_share": 0.1815,
-          "team": "SA",
-          "team_id": "24"
-        },
-        {
-          "fg_probability": 0.4271,
-          "id": "5211175",
-          "name": "Zaccharie Risacher",
-          "probability": 0.07927,
-          "shot_share": 0.164,
-          "team": "DAL",
-          "team_id": "6"
-        },
-        {
-          "fg_probability": 0.5316,
-          "id": "4278049",
-          "name": "Daniel Gafford",
-          "probability": 0.07222,
-          "shot_share": 0.1216,
-          "team": "DAL",
-          "team_id": "6"
-        },
-        {
-          "fg_probability": 0.422,
-          "id": "4845367",
-          "name": "Stephon Castle",
-          "probability": 0.07178,
-          "shot_share": 0.1535,
-          "team": "SA",
-          "team_id": "24"
-        },
-        {
-          "fg_probability": 0.4373,
-          "id": "4592479",
-          "name": "Julian Champagnie",
-          "probability": 0.05228,
-          "shot_share": 0.1129,
-          "team": "SA",
-          "team_id": "24"
-        },
-        {
-          "fg_probability": 0.4344,
-          "id": "4278078",
-          "name": "P.J. Washington",
-          "probability": 0.03193,
-          "shot_share": 0.0661,
-          "team": "DAL",
-          "team_id": "6"
-        }
-      ],
-      "quality": "watchlist_only",
-      "simulations": 40000,
-      "tip_home_probability": 0.5,
-      "tipoff_utc": "2026-12-05T02:30:00+00:00"
-    },
-    {
-      "data_source": "espn_site_v2",
       "game_id": "401909452",
-      "generated_at_utc": "2026-12-05T00:52:35.468154+00:00",
-      "historical_games_available": 1560,
+      "generated_at_utc": "2026-12-05T08:57:20.973344+00:00",
+      "historical_games_available": 1562,
       "lineup_status": "projected",
       "matchup": "BOS @ DET",
       "model": "opening-possession-v2-espn",
@@ -214,8 +109,8 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401909453",
-      "generated_at_utc": "2026-12-05T00:52:35.468154+00:00",
-      "historical_games_available": 1560,
+      "generated_at_utc": "2026-12-05T08:57:20.973344+00:00",
+      "historical_games_available": 1562,
       "lineup_status": "projected",
       "matchup": "MEM @ POR",
       "model": "opening-possession-v2-espn",
@@ -317,7 +212,7 @@
       "tipoff_utc": "2026-12-06T03:00:00+00:00"
     }
   ],
-  "generated_at_utc": "2026-12-05T00:52:35.468154+00:00",
+  "generated_at_utc": "2026-12-05T08:57:20.973344+00:00",
   "model": "opening-possession-v2-espn",
   "skipped": [],
   "version": "0.1.0"
