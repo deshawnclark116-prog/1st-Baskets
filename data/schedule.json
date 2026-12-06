@@ -21934,7 +21934,7 @@
       "code": "DET",
       "id": "8"
     },
-    "status": 1,
+    "status": 3,
     "tipoff_utc": "2026-12-06T00:30:00+00:00"
   },
   {
@@ -21948,7 +21948,7 @@
       "code": "POR",
       "id": "22"
     },
-    "status": 1,
+    "status": 3,
     "tipoff_utc": "2026-12-06T03:00:00+00:00"
   },
   {
@@ -22107,17 +22107,17 @@
   },
   {
     "away": {
-      "code": "TBD",
-      "id": "-2"
+      "code": "BOS",
+      "id": "2"
     },
     "data_source": "espn_site_v2",
     "game_id": "401937079",
     "home": {
-      "code": "TBD",
-      "id": "-1"
+      "code": "ATL",
+      "id": "1"
     },
     "status": 1,
-    "tipoff_utc": "2026-12-08T05:00:00+00:00"
+    "tipoff_utc": "2026-12-09T00:00:00+00:00"
   },
   {
     "away": {
@@ -22127,11 +22127,11 @@
     "data_source": "espn_site_v2",
     "game_id": "401937080",
     "home": {
-      "code": "TBD",
-      "id": "-1"
+      "code": "MEM",
+      "id": "29"
     },
     "status": 1,
-    "tipoff_utc": "2026-12-08T05:00:00+00:00"
+    "tipoff_utc": "2026-12-09T02:30:00+00:00"
   },
   {
     "away": {
@@ -22177,6 +22177,20 @@
   },
   {
     "away": {
+      "code": "DET",
+      "id": "8"
+    },
+    "data_source": "espn_site_v2",
+    "game_id": "401938680",
+    "home": {
+      "code": "PHI",
+      "id": "20"
+    },
+    "status": 1,
+    "tipoff_utc": "2026-12-11T00:00:00+00:00"
+  },
+  {
+    "away": {
       "code": "NO",
       "id": "3"
     },
@@ -22213,6 +22227,20 @@
     "home": {
       "code": "MIL",
       "id": "15"
+    },
+    "status": 1,
+    "tipoff_utc": "2026-12-11T01:00:00+00:00"
+  },
+  {
+    "away": {
+      "code": "POR",
+      "id": "22"
+    },
+    "data_source": "espn_site_v2",
+    "game_id": "401938765",
+    "home": {
+      "code": "DAL",
+      "id": "6"
     },
     "status": 1,
     "tipoff_utc": "2026-12-11T01:00:00+00:00"
