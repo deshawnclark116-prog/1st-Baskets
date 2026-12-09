@@ -22116,7 +22116,7 @@
       "code": "ATL",
       "id": "1"
     },
-    "status": 2,
+    "status": 3,
     "tipoff_utc": "2026-12-09T00:00:00+00:00"
   },
   {
@@ -22130,7 +22130,7 @@
       "code": "MEM",
       "id": "29"
     },
-    "status": 1,
+    "status": 3,
     "tipoff_utc": "2026-12-09T02:30:00+00:00"
   },
   {
@@ -22317,14 +22317,14 @@
   },
   {
     "away": {
-      "code": "TBD",
-      "id": "-2"
+      "code": "SA",
+      "id": "24"
     },
     "data_source": "espn_site_v2",
     "game_id": "401909456",
     "home": {
-      "code": "TBD",
-      "id": "-1"
+      "code": "BOS",
+      "id": "2"
     },
     "status": 1,
     "tipoff_utc": "2026-12-12T01:00:00+00:00"
