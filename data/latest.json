@@ -4,7 +4,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401937107",
-      "generated_at_utc": "2026-12-10T05:56:08.532008+00:00",
+      "generated_at_utc": "2026-12-10T22:27:54.556071+00:00",
       "historical_games_available": 1577,
       "lineup_status": "projected",
       "matchup": "NY @ CHA",
@@ -109,7 +109,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401937108",
-      "generated_at_utc": "2026-12-10T05:56:08.532008+00:00",
+      "generated_at_utc": "2026-12-10T22:27:54.556071+00:00",
       "historical_games_available": 1577,
       "lineup_status": "projected",
       "matchup": "CHI @ ORL",
@@ -214,7 +214,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401937109",
-      "generated_at_utc": "2026-12-10T05:56:08.532008+00:00",
+      "generated_at_utc": "2026-12-10T22:27:54.556071+00:00",
       "historical_games_available": 1577,
       "lineup_status": "projected",
       "matchup": "IND @ WSH",
@@ -319,7 +319,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401938680",
-      "generated_at_utc": "2026-12-10T05:56:08.532008+00:00",
+      "generated_at_utc": "2026-12-10T22:27:54.556071+00:00",
       "historical_games_available": 1577,
       "lineup_status": "projected",
       "matchup": "DET @ PHI",
@@ -424,7 +424,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401937110",
-      "generated_at_utc": "2026-12-10T05:56:08.532008+00:00",
+      "generated_at_utc": "2026-12-10T22:27:54.556071+00:00",
       "historical_games_available": 1577,
       "lineup_status": "projected",
       "matchup": "NO @ BKN",
@@ -529,7 +529,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401937111",
-      "generated_at_utc": "2026-12-10T05:56:08.532008+00:00",
+      "generated_at_utc": "2026-12-10T22:27:54.556071+00:00",
       "historical_games_available": 1577,
       "lineup_status": "projected",
       "matchup": "CLE @ MIA",
@@ -634,7 +634,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401937112",
-      "generated_at_utc": "2026-12-10T05:56:08.532008+00:00",
+      "generated_at_utc": "2026-12-10T22:27:54.556071+00:00",
       "historical_games_available": 1577,
       "lineup_status": "projected",
       "matchup": "TOR @ MIL",
@@ -739,7 +739,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401938765",
-      "generated_at_utc": "2026-12-10T05:56:08.532008+00:00",
+      "generated_at_utc": "2026-12-10T22:27:54.556071+00:00",
       "historical_games_available": 1577,
       "lineup_status": "projected",
       "matchup": "POR @ DAL",
@@ -844,7 +844,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401937113",
-      "generated_at_utc": "2026-12-10T05:56:08.532008+00:00",
+      "generated_at_utc": "2026-12-10T22:27:54.556071+00:00",
       "historical_games_available": 1577,
       "lineup_status": "projected",
       "matchup": "OKC @ PHX",
@@ -949,7 +949,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401937114",
-      "generated_at_utc": "2026-12-10T05:56:08.532008+00:00",
+      "generated_at_utc": "2026-12-10T22:27:54.556071+00:00",
       "historical_games_available": 1577,
       "lineup_status": "projected",
       "matchup": "DEN @ GS",
@@ -1054,7 +1054,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401937115",
-      "generated_at_utc": "2026-12-10T05:56:08.532008+00:00",
+      "generated_at_utc": "2026-12-10T22:27:54.556071+00:00",
       "historical_games_available": 1577,
       "lineup_status": "projected",
       "matchup": "UTAH @ LAL",
@@ -1159,7 +1159,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401937116",
-      "generated_at_utc": "2026-12-10T05:56:08.532008+00:00",
+      "generated_at_utc": "2026-12-10T22:27:54.556071+00:00",
       "historical_games_available": 1577,
       "lineup_status": "projected",
       "matchup": "MIN @ SAC",
@@ -1264,7 +1264,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401937117",
-      "generated_at_utc": "2026-12-10T05:56:08.532008+00:00",
+      "generated_at_utc": "2026-12-10T22:27:54.556071+00:00",
       "historical_games_available": 1577,
       "lineup_status": "projected",
       "matchup": "HOU @ LAC",
@@ -1365,9 +1365,114 @@
       "simulations": 40000,
       "tip_home_probability": 0.5,
       "tipoff_utc": "2026-12-11T03:30:00+00:00"
+    },
+    {
+      "data_source": "espn_site_v2",
+      "game_id": "401909456",
+      "generated_at_utc": "2026-12-10T22:27:54.556071+00:00",
+      "historical_games_available": 1577,
+      "lineup_status": "projected",
+      "matchup": "SA @ BOS",
+      "model": "opening-possession-v2-espn",
+      "predictions": [
+        {
+          "fg_probability": 0.4631,
+          "id": "4251",
+          "name": "Paul George",
+          "probability": 0.17297,
+          "shot_share": 0.3522,
+          "team": "BOS",
+          "team_id": "2"
+        },
+        {
+          "fg_probability": 0.5187,
+          "id": "5104157",
+          "name": "Victor Wembanyama",
+          "probability": 0.15215,
+          "shot_share": 0.2736,
+          "team": "SA",
+          "team_id": "24"
+        },
+        {
+          "fg_probability": 0.4704,
+          "id": "4065648",
+          "name": "Jayson Tatum",
+          "probability": 0.12702,
+          "shot_share": 0.2497,
+          "team": "BOS",
+          "team_id": "2"
+        },
+        {
+          "fg_probability": 0.4498,
+          "id": "4845367",
+          "name": "Stephon Castle",
+          "probability": 0.12003,
+          "shot_share": 0.2414,
+          "team": "SA",
+          "team_id": "24"
+        },
+        {
+          "fg_probability": 0.4463,
+          "id": "3078576",
+          "name": "Derrick White",
+          "probability": 0.11803,
+          "shot_share": 0.2482,
+          "team": "BOS",
+          "team_id": "2"
+        },
+        {
+          "fg_probability": 0.4079,
+          "id": "4395630",
+          "name": "Devin Vassell",
+          "probability": 0.09298,
+          "shot_share": 0.22,
+          "team": "SA",
+          "team_id": "24"
+        },
+        {
+          "fg_probability": 0.4935,
+          "id": "4066259",
+          "name": "De'Aaron Fox",
+          "probability": 0.08232,
+          "shot_share": 0.1559,
+          "team": "SA",
+          "team_id": "24"
+        },
+        {
+          "fg_probability": 0.497,
+          "id": "5037871",
+          "name": "Dylan Harper",
+          "probability": 0.0569,
+          "shot_share": 0.1091,
+          "team": "SA",
+          "team_id": "24"
+        },
+        {
+          "fg_probability": 0.5114,
+          "id": "4397424",
+          "name": "Neemias Queta",
+          "probability": 0.04705,
+          "shot_share": 0.0855,
+          "team": "BOS",
+          "team_id": "2"
+        },
+        {
+          "fg_probability": 0.4584,
+          "id": "4683689",
+          "name": "Jordan Walsh",
+          "probability": 0.03055,
+          "shot_share": 0.0645,
+          "team": "BOS",
+          "team_id": "2"
+        }
+      ],
+      "quality": "watchlist_only",
+      "simulations": 40000,
+      "tip_home_probability": 0.5,
+      "tipoff_utc": "2026-12-12T01:00:00+00:00"
     }
   ],
-  "generated_at_utc": "2026-12-10T05:56:08.532008+00:00",
+  "generated_at_utc": "2026-12-10T22:27:54.556071+00:00",
   "model": "opening-possession-v2-espn",
   "skipped": [],
   "version": "0.1.0"
