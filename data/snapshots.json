@@ -64363,5 +64363,635 @@
     "simulations": 40000,
     "tip_home_probability": 0.5,
     "tipoff_utc": "2026-12-14T02:00:00+00:00"
+  },
+  {
+    "data_source": "espn_site_v2",
+    "game_id": "401910098",
+    "generated_at_utc": "2026-12-13T09:36:06.855043+00:00",
+    "historical_games_available": 1599,
+    "lineup_status": "projected",
+    "matchup": "BOS @ BKN",
+    "model": "opening-possession-v2-espn",
+    "predictions": [
+      {
+        "fg_probability": 0.4497,
+        "id": "4251",
+        "name": "Paul George",
+        "probability": 0.16342,
+        "shot_share": 0.3294,
+        "team": "BOS",
+        "team_id": "2"
+      },
+      {
+        "fg_probability": 0.4318,
+        "id": "3078576",
+        "name": "Derrick White",
+        "probability": 0.13695,
+        "shot_share": 0.2879,
+        "team": "BOS",
+        "team_id": "2"
+      },
+      {
+        "fg_probability": 0.4384,
+        "id": "3064514",
+        "name": "Julius Randle",
+        "probability": 0.13523,
+        "shot_share": 0.2759,
+        "team": "BKN",
+        "team_id": "17"
+      },
+      {
+        "fg_probability": 0.4957,
+        "id": "4278104",
+        "name": "Michael Porter Jr.",
+        "probability": 0.12162,
+        "shot_share": 0.2264,
+        "team": "BKN",
+        "team_id": "17"
+      },
+      {
+        "fg_probability": 0.4681,
+        "id": "5101761",
+        "name": "Mikel Brown Jr.",
+        "probability": 0.11625,
+        "shot_share": 0.2277,
+        "team": "BKN",
+        "team_id": "17"
+      },
+      {
+        "fg_probability": 0.4575,
+        "id": "4065648",
+        "name": "Jayson Tatum",
+        "probability": 0.11148,
+        "shot_share": 0.2222,
+        "team": "BOS",
+        "team_id": "2"
+      },
+      {
+        "fg_probability": 0.4549,
+        "id": "4432194",
+        "name": "Day'Ron Sharpe",
+        "probability": 0.10527,
+        "shot_share": 0.2156,
+        "team": "BKN",
+        "team_id": "17"
+      },
+      {
+        "fg_probability": 0.5009,
+        "id": "4397424",
+        "name": "Neemias Queta",
+        "probability": 0.0539,
+        "shot_share": 0.1013,
+        "team": "BOS",
+        "team_id": "2"
+      },
+      {
+        "fg_probability": 0.4532,
+        "id": "4683689",
+        "name": "Jordan Walsh",
+        "probability": 0.02888,
+        "shot_share": 0.0593,
+        "team": "BOS",
+        "team_id": "2"
+      },
+      {
+        "fg_probability": 0.4558,
+        "id": "5107173",
+        "name": "Danny Wolf",
+        "probability": 0.027,
+        "shot_share": 0.0544,
+        "team": "BKN",
+        "team_id": "17"
+      }
+    ],
+    "quality": "watchlist_only",
+    "simulations": 40000,
+    "tip_home_probability": 0.5,
+    "tipoff_utc": "2026-12-13T20:00:00+00:00"
+  },
+  {
+    "data_source": "espn_site_v2",
+    "game_id": "401910099",
+    "generated_at_utc": "2026-12-13T09:36:06.855043+00:00",
+    "historical_games_available": 1599,
+    "lineup_status": "projected",
+    "matchup": "TOR @ OKC",
+    "model": "opening-possession-v2-espn",
+    "predictions": [
+      {
+        "fg_probability": 0.512,
+        "id": "4433134",
+        "name": "Scottie Barnes",
+        "probability": 0.24425,
+        "shot_share": 0.446,
+        "team": "TOR",
+        "team_id": "28"
+      },
+      {
+        "fg_probability": 0.4537,
+        "id": "4278073",
+        "name": "Shai Gilgeous-Alexander",
+        "probability": 0.1659,
+        "shot_share": 0.3434,
+        "team": "OKC",
+        "team_id": "25"
+      },
+      {
+        "fg_probability": 0.4832,
+        "id": "4900671",
+        "name": "Ajay Mitchell",
+        "probability": 0.11413,
+        "shot_share": 0.2238,
+        "team": "OKC",
+        "team_id": "25"
+      },
+      {
+        "fg_probability": 0.4785,
+        "id": "4222252",
+        "name": "Isaiah Hartenstein",
+        "probability": 0.10437,
+        "shot_share": 0.2024,
+        "team": "OKC",
+        "team_id": "25"
+      },
+      {
+        "fg_probability": 0.4376,
+        "id": "4683778",
+        "name": "Jared McCain",
+        "probability": 0.082,
+        "shot_share": 0.1732,
+        "team": "OKC",
+        "team_id": "25"
+      },
+      {
+        "fg_probability": 0.4993,
+        "id": "3134908",
+        "name": "Jakob Poeltl",
+        "probability": 0.07967,
+        "shot_share": 0.1505,
+        "team": "TOR",
+        "team_id": "28"
+      },
+      {
+        "fg_probability": 0.3924,
+        "id": "4395724",
+        "name": "Immanuel Quickley",
+        "probability": 0.067,
+        "shot_share": 0.1577,
+        "team": "TOR",
+        "team_id": "28"
+      },
+      {
+        "fg_probability": 0.466,
+        "id": "5149115",
+        "name": "Allen Graves",
+        "probability": 0.0607,
+        "shot_share": 0.12,
+        "team": "TOR",
+        "team_id": "28"
+      },
+      {
+        "fg_probability": 0.4071,
+        "id": "4684272",
+        "name": "Ja'Kobe Walter",
+        "probability": 0.05368,
+        "shot_share": 0.1258,
+        "team": "TOR",
+        "team_id": "28"
+      },
+      {
+        "fg_probability": 0.469,
+        "id": "2991350",
+        "name": "Alex Caruso",
+        "probability": 0.0283,
+        "shot_share": 0.0572,
+        "team": "OKC",
+        "team_id": "25"
+      }
+    ],
+    "quality": "watchlist_only",
+    "simulations": 40000,
+    "tip_home_probability": 0.5,
+    "tipoff_utc": "2026-12-13T20:30:00+00:00"
+  },
+  {
+    "data_source": "espn_site_v2",
+    "game_id": "401910100",
+    "generated_at_utc": "2026-12-13T09:36:06.855043+00:00",
+    "historical_games_available": 1599,
+    "lineup_status": "projected",
+    "matchup": "DET @ IND",
+    "model": "opening-possession-v2-espn",
+    "predictions": [
+      {
+        "fg_probability": 0.4806,
+        "id": "3908845",
+        "name": "John Collins",
+        "probability": 0.14755,
+        "shot_share": 0.2663,
+        "team": "DET",
+        "team_id": "8"
+      },
+      {
+        "fg_probability": 0.489,
+        "id": "4017837",
+        "name": "Ivica Zubac",
+        "probability": 0.13335,
+        "shot_share": 0.2404,
+        "team": "IND",
+        "team_id": "11"
+      },
+      {
+        "fg_probability": 0.3666,
+        "id": "4395712",
+        "name": "Andrew Nembhard",
+        "probability": 0.12552,
+        "shot_share": 0.3011,
+        "team": "IND",
+        "team_id": "11"
+      },
+      {
+        "fg_probability": 0.4502,
+        "id": "4395702",
+        "name": "Isaiah Joe",
+        "probability": 0.1151,
+        "shot_share": 0.2186,
+        "team": "DET",
+        "team_id": "8"
+      },
+      {
+        "fg_probability": 0.4864,
+        "id": "3149673",
+        "name": "Pascal Siakam",
+        "probability": 0.10802,
+        "shot_share": 0.1947,
+        "team": "IND",
+        "team_id": "11"
+      },
+      {
+        "fg_probability": 0.3811,
+        "id": "4396909",
+        "name": "Aaron Nesmith",
+        "probability": 0.09635,
+        "shot_share": 0.2243,
+        "team": "IND",
+        "team_id": "11"
+      },
+      {
+        "fg_probability": 0.386,
+        "id": "3157465",
+        "name": "Duncan Robinson",
+        "probability": 0.0949,
+        "shot_share": 0.2155,
+        "team": "DET",
+        "team_id": "8"
+      },
+      {
+        "fg_probability": 0.5173,
+        "id": "4684742",
+        "name": "Ausar Thompson",
+        "probability": 0.08347,
+        "shot_share": 0.1429,
+        "team": "DET",
+        "team_id": "8"
+      },
+      {
+        "fg_probability": 0.4142,
+        "id": "5107199",
+        "name": "Daniss Jenkins",
+        "probability": 0.07518,
+        "shot_share": 0.1567,
+        "team": "DET",
+        "team_id": "8"
+      },
+      {
+        "fg_probability": 0.4752,
+        "id": "4396993",
+        "name": "Tyrese Haliburton",
+        "probability": 0.02055,
+        "shot_share": 0.0395,
+        "team": "IND",
+        "team_id": "11"
+      }
+    ],
+    "quality": "watchlist_only",
+    "simulations": 40000,
+    "tip_home_probability": 0.5,
+    "tipoff_utc": "2026-12-13T22:00:00+00:00"
+  },
+  {
+    "data_source": "espn_site_v2",
+    "game_id": "401910101",
+    "generated_at_utc": "2026-12-13T09:36:06.855043+00:00",
+    "historical_games_available": 1599,
+    "lineup_status": "projected",
+    "matchup": "HOU @ CHI",
+    "model": "opening-possession-v2-espn",
+    "predictions": [
+      {
+        "fg_probability": 0.5243,
+        "id": "3202",
+        "name": "Kevin Durant",
+        "probability": 0.16078,
+        "shot_share": 0.284,
+        "team": "HOU",
+        "team_id": "10"
+      },
+      {
+        "fg_probability": 0.4157,
+        "id": "4397189",
+        "name": "Jalen Smith",
+        "probability": 0.12752,
+        "shot_share": 0.2857,
+        "team": "CHI",
+        "team_id": "4"
+      },
+      {
+        "fg_probability": 0.5376,
+        "id": "4684740",
+        "name": "Amen Thompson",
+        "probability": 0.12577,
+        "shot_share": 0.2203,
+        "team": "HOU",
+        "team_id": "10"
+      },
+      {
+        "fg_probability": 0.4155,
+        "id": "4711294",
+        "name": "Matas Buzelis",
+        "probability": 0.11622,
+        "shot_share": 0.262,
+        "team": "CHI",
+        "team_id": "4"
+      },
+      {
+        "fg_probability": 0.4468,
+        "id": "4432639",
+        "name": "Jabari Smith Jr.",
+        "probability": 0.10178,
+        "shot_share": 0.2106,
+        "team": "HOU",
+        "team_id": "10"
+      },
+      {
+        "fg_probability": 0.479,
+        "id": "4432822",
+        "name": "Isaac Okoro",
+        "probability": 0.08095,
+        "shot_share": 0.1574,
+        "team": "CHI",
+        "team_id": "4"
+      },
+      {
+        "fg_probability": 0.507,
+        "id": "4871144",
+        "name": "Alperen Sengun",
+        "probability": 0.08085,
+        "shot_share": 0.1504,
+        "team": "HOU",
+        "team_id": "10"
+      },
+      {
+        "fg_probability": 0.4386,
+        "id": "4871145",
+        "name": "Josh Giddey",
+        "probability": 0.076,
+        "shot_share": 0.1634,
+        "team": "CHI",
+        "team_id": "4"
+      },
+      {
+        "fg_probability": 0.5235,
+        "id": "2990984",
+        "name": "Buddy Hield",
+        "probability": 0.07283,
+        "shot_share": 0.1315,
+        "team": "CHI",
+        "team_id": "4"
+      },
+      {
+        "fg_probability": 0.3881,
+        "id": "2991230",
+        "name": "Fred VanVleet",
+        "probability": 0.0573,
+        "shot_share": 0.1346,
+        "team": "HOU",
+        "team_id": "10"
+      }
+    ],
+    "quality": "watchlist_only",
+    "simulations": 40000,
+    "tip_home_probability": 0.5,
+    "tipoff_utc": "2026-12-13T23:00:00+00:00"
+  },
+  {
+    "data_source": "espn_site_v2",
+    "game_id": "401910102",
+    "generated_at_utc": "2026-12-13T09:36:06.855043+00:00",
+    "historical_games_available": 1599,
+    "lineup_status": "projected",
+    "matchup": "LAC @ SA",
+    "model": "opening-possession-v2-espn",
+    "predictions": [
+      {
+        "fg_probability": 0.5173,
+        "id": "5104157",
+        "name": "Victor Wembanyama",
+        "probability": 0.1493,
+        "shot_share": 0.2508,
+        "team": "SA",
+        "team_id": "24"
+      },
+      {
+        "fg_probability": 0.4576,
+        "id": "4396907",
+        "name": "Darius Garland",
+        "probability": 0.14877,
+        "shot_share": 0.295,
+        "team": "LAC",
+        "team_id": "12"
+      },
+      {
+        "fg_probability": 0.4188,
+        "id": "3448",
+        "name": "Brook Lopez",
+        "probability": 0.14065,
+        "shot_share": 0.3099,
+        "team": "LAC",
+        "team_id": "12"
+      },
+      {
+        "fg_probability": 0.4165,
+        "id": "4395630",
+        "name": "Devin Vassell",
+        "probability": 0.12532,
+        "shot_share": 0.269,
+        "team": "SA",
+        "team_id": "24"
+      },
+      {
+        "fg_probability": 0.4467,
+        "id": "4845367",
+        "name": "Stephon Castle",
+        "probability": 0.12055,
+        "shot_share": 0.2415,
+        "team": "SA",
+        "team_id": "24"
+      },
+      {
+        "fg_probability": 0.41,
+        "id": "4066648",
+        "name": "Rui Hachimura",
+        "probability": 0.08803,
+        "shot_share": 0.1918,
+        "team": "LAC",
+        "team_id": "12"
+      },
+      {
+        "fg_probability": 0.4787,
+        "id": "4066259",
+        "name": "De'Aaron Fox",
+        "probability": 0.07495,
+        "shot_share": 0.1427,
+        "team": "SA",
+        "team_id": "24"
+      },
+      {
+        "fg_probability": 0.4974,
+        "id": "3936099",
+        "name": "Derrick Jones Jr.",
+        "probability": 0.054,
+        "shot_share": 0.0993,
+        "team": "LAC",
+        "team_id": "12"
+      },
+      {
+        "fg_probability": 0.489,
+        "id": "5037871",
+        "name": "Dylan Harper",
+        "probability": 0.05087,
+        "shot_share": 0.0959,
+        "team": "SA",
+        "team_id": "24"
+      },
+      {
+        "fg_probability": 0.4143,
+        "id": "3913176",
+        "name": "Brandon Ingram",
+        "probability": 0.04755,
+        "shot_share": 0.104,
+        "team": "LAC",
+        "team_id": "12"
+      }
+    ],
+    "quality": "watchlist_only",
+    "simulations": 40000,
+    "tip_home_probability": 0.5,
+    "tipoff_utc": "2026-12-14T00:00:00+00:00"
+  },
+  {
+    "data_source": "espn_site_v2",
+    "game_id": "401910103",
+    "generated_at_utc": "2026-12-13T09:36:06.855043+00:00",
+    "historical_games_available": 1599,
+    "lineup_status": "projected",
+    "matchup": "NO @ SAC",
+    "model": "opening-possession-v2-espn",
+    "predictions": [
+      {
+        "fg_probability": 0.355,
+        "id": "5144091",
+        "name": "Jeremiah Fears",
+        "probability": 0.14918,
+        "shot_share": 0.3659,
+        "team": "NO",
+        "team_id": "3"
+      },
+      {
+        "fg_probability": 0.4943,
+        "id": "3155942",
+        "name": "Domantas Sabonis",
+        "probability": 0.14642,
+        "shot_share": 0.2519,
+        "team": "SAC",
+        "team_id": "23"
+      },
+      {
+        "fg_probability": 0.4448,
+        "id": "5142620",
+        "name": "Darius Acuff Jr.",
+        "probability": 0.12477,
+        "shot_share": 0.2437,
+        "team": "SAC",
+        "team_id": "23"
+      },
+      {
+        "fg_probability": 0.4479,
+        "id": "4065732",
+        "name": "De'Andre Hunter",
+        "probability": 0.11375,
+        "shot_share": 0.2173,
+        "team": "SAC",
+        "team_id": "23"
+      },
+      {
+        "fg_probability": 0.5504,
+        "id": "4395628",
+        "name": "Zion Williamson",
+        "probability": 0.09995,
+        "shot_share": 0.1615,
+        "team": "NO",
+        "team_id": "3"
+      },
+      {
+        "fg_probability": 0.4399,
+        "id": "4431679",
+        "name": "Precious Achiuwa",
+        "probability": 0.08972,
+        "shot_share": 0.1753,
+        "team": "SAC",
+        "team_id": "23"
+      },
+      {
+        "fg_probability": 0.3815,
+        "id": "5061589",
+        "name": "Yves Missi",
+        "probability": 0.08198,
+        "shot_share": 0.1882,
+        "team": "NO",
+        "team_id": "3"
+      },
+      {
+        "fg_probability": 0.3933,
+        "id": "4277813",
+        "name": "Herbert Jones",
+        "probability": 0.07618,
+        "shot_share": 0.1669,
+        "team": "NO",
+        "team_id": "3"
+      },
+      {
+        "fg_probability": 0.4715,
+        "id": "4397688",
+        "name": "Trey Murphy III",
+        "probability": 0.06245,
+        "shot_share": 0.1176,
+        "team": "NO",
+        "team_id": "3"
+      },
+      {
+        "fg_probability": 0.4255,
+        "id": "4594327",
+        "name": "Keegan Murray",
+        "probability": 0.0556,
+        "shot_share": 0.1118,
+        "team": "SAC",
+        "team_id": "23"
+      }
+    ],
+    "quality": "watchlist_only",
+    "simulations": 40000,
+    "tip_home_probability": 0.5,
+    "tipoff_utc": "2026-12-14T02:00:00+00:00"
   }
 ]
