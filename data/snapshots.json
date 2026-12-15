@@ -67408,5 +67408,215 @@
     "simulations": 40000,
     "tip_home_probability": 0.5,
     "tipoff_utc": "2026-12-15T03:00:00+00:00"
+  },
+  {
+    "data_source": "espn_site_v2",
+    "game_id": "401910115",
+    "generated_at_utc": "2026-12-15T12:59:13.283425+00:00",
+    "historical_games_available": 1616,
+    "lineup_status": "projected",
+    "matchup": "SA @ CLE",
+    "model": "opening-possession-v2-espn",
+    "predictions": [
+      {
+        "fg_probability": 0.5298,
+        "id": "3908809",
+        "name": "Donovan Mitchell",
+        "probability": 0.20028,
+        "shot_share": 0.3535,
+        "team": "CLE",
+        "team_id": "5"
+      },
+      {
+        "fg_probability": 0.4074,
+        "id": "4395630",
+        "name": "Devin Vassell",
+        "probability": 0.13155,
+        "shot_share": 0.3027,
+        "team": "SA",
+        "team_id": "24"
+      },
+      {
+        "fg_probability": 0.5051,
+        "id": "5104157",
+        "name": "Victor Wembanyama",
+        "probability": 0.12957,
+        "shot_share": 0.2456,
+        "team": "SA",
+        "team_id": "24"
+      },
+      {
+        "fg_probability": 0.5473,
+        "id": "4066328",
+        "name": "Jarrett Allen",
+        "probability": 0.10935,
+        "shot_share": 0.1897,
+        "team": "CLE",
+        "team_id": "5"
+      },
+      {
+        "fg_probability": 0.423,
+        "id": "4845367",
+        "name": "Stephon Castle",
+        "probability": 0.10917,
+        "shot_share": 0.2422,
+        "team": "SA",
+        "team_id": "24"
+      },
+      {
+        "fg_probability": 0.439,
+        "id": "3992",
+        "name": "James Harden",
+        "probability": 0.0844,
+        "shot_share": 0.1819,
+        "team": "CLE",
+        "team_id": "5"
+      },
+      {
+        "fg_probability": 0.4663,
+        "id": "4432158",
+        "name": "Evan Mobley",
+        "probability": 0.07112,
+        "shot_share": 0.1508,
+        "team": "CLE",
+        "team_id": "5"
+      },
+      {
+        "fg_probability": 0.4762,
+        "id": "4066259",
+        "name": "De'Aaron Fox",
+        "probability": 0.06402,
+        "shot_share": 0.1227,
+        "team": "SA",
+        "team_id": "24"
+      },
+      {
+        "fg_probability": 0.4292,
+        "id": "4576087",
+        "name": "Peyton Watson",
+        "probability": 0.05645,
+        "shot_share": 0.1242,
+        "team": "CLE",
+        "team_id": "5"
+      },
+      {
+        "fg_probability": 0.4864,
+        "id": "5037871",
+        "name": "Dylan Harper",
+        "probability": 0.04408,
+        "shot_share": 0.0868,
+        "team": "SA",
+        "team_id": "24"
+      }
+    ],
+    "quality": "watchlist_only",
+    "simulations": 40000,
+    "tip_home_probability": 0.5,
+    "tipoff_utc": "2026-12-16T01:00:00+00:00"
+  },
+  {
+    "data_source": "espn_site_v2",
+    "game_id": "401910116",
+    "generated_at_utc": "2026-12-15T12:59:13.283425+00:00",
+    "historical_games_available": 1616,
+    "lineup_status": "projected",
+    "matchup": "DEN @ POR",
+    "model": "opening-possession-v2-espn",
+    "predictions": [
+      {
+        "fg_probability": 0.4917,
+        "id": "4683021",
+        "name": "Deni Avdija",
+        "probability": 0.16637,
+        "shot_share": 0.3228,
+        "team": "POR",
+        "team_id": "22"
+      },
+      {
+        "fg_probability": 0.5349,
+        "id": "3112335",
+        "name": "Nikola Jokic",
+        "probability": 0.14838,
+        "shot_share": 0.2598,
+        "team": "DEN",
+        "team_id": "7"
+      },
+      {
+        "fg_probability": 0.4622,
+        "id": "3138196",
+        "name": "Cameron Johnson",
+        "probability": 0.14315,
+        "shot_share": 0.2925,
+        "team": "DEN",
+        "team_id": "7"
+      },
+      {
+        "fg_probability": 0.4904,
+        "id": "5105565",
+        "name": "Donovan Clingan",
+        "probability": 0.14067,
+        "shot_share": 0.2663,
+        "team": "POR",
+        "team_id": "22"
+      },
+      {
+        "fg_probability": 0.4057,
+        "id": "4431736",
+        "name": "Toumani Camara",
+        "probability": 0.10497,
+        "shot_share": 0.2421,
+        "team": "POR",
+        "team_id": "22"
+      },
+      {
+        "fg_probability": 0.4562,
+        "id": "3936299",
+        "name": "Jamal Murray",
+        "probability": 0.09805,
+        "shot_share": 0.2036,
+        "team": "DEN",
+        "team_id": "7"
+      },
+      {
+        "fg_probability": 0.5085,
+        "id": "4431767",
+        "name": "Christian Braun",
+        "probability": 0.06413,
+        "shot_share": 0.1155,
+        "team": "DEN",
+        "team_id": "7"
+      },
+      {
+        "fg_probability": 0.4029,
+        "id": "3064290",
+        "name": "Aaron Gordon",
+        "probability": 0.05547,
+        "shot_share": 0.1286,
+        "team": "DEN",
+        "team_id": "7"
+      },
+      {
+        "fg_probability": 0.4518,
+        "id": "4279888",
+        "name": "Ja Morant",
+        "probability": 0.04358,
+        "shot_share": 0.0866,
+        "team": "POR",
+        "team_id": "22"
+      },
+      {
+        "fg_probability": 0.4113,
+        "id": "5081727",
+        "name": "Sidy Cissoko",
+        "probability": 0.03522,
+        "shot_share": 0.0821,
+        "team": "POR",
+        "team_id": "22"
+      }
+    ],
+    "quality": "watchlist_only",
+    "simulations": 40000,
+    "tip_home_probability": 0.5,
+    "tipoff_utc": "2026-12-16T04:00:00+00:00"
   }
 ]
