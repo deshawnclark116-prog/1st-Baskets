@@ -1,12 +1,12 @@
 {
-  "eligible_predictions": 194,
-  "generated_at_utc": "2026-12-16T06:28:40.778170+00:00",
-  "graded_predictions": 160,
+  "eligible_predictions": 195,
+  "generated_at_utc": "2026-12-16T17:31:40.804682+00:00",
+  "graded_predictions": 161,
   "lineup_misses": 34,
-  "mean_brier_all": 0.08484,
-  "mean_brier_on_covered": 0.08124,
-  "mean_log_loss_all": 5.10185,
-  "mean_log_loss_on_covered": 2.2716,
+  "mean_brier_all": 0.08489,
+  "mean_brier_on_covered": 0.08132,
+  "mean_log_loss_all": 5.09176,
+  "mean_log_loss_on_covered": 2.27695,
   "model": "opening-possession-v2-espn",
   "rows": [
     {
@@ -3106,6 +3106,25 @@
       "uniform_log_loss_all": 2.3025850929940455
     },
     {
+      "brier": 0.09397975624545456,
+      "brier_all": 0.09397975624545456,
+      "first_scorer": "4279888",
+      "game_id": "401910116",
+      "graded": true,
+      "lineup_miss": false,
+      "lineup_status": "projected",
+      "log_loss": 3.133156949465663,
+      "log_loss_all": 3.133156949465663,
+      "tipoff_utc": "2026-12-16T04:00:00+00:00",
+      "top1": 0,
+      "top3": 0,
+      "top_prediction": "Deni Avdija",
+      "uniform_brier": 0.08181818181818182,
+      "uniform_brier_all": 0.08181818181818182,
+      "uniform_log_loss": 2.3025850929940455,
+      "uniform_log_loss_all": 2.3025850929940455
+    },
+    {
       "brier": 0.08943997073636364,
       "brier_all": 0.08943997073636364,
       "first_scorer": "4431680",
@@ -3596,11 +3615,11 @@
   ],
   "scope": "latest genuine pre-tip snapshot per game (no hindsight)",
   "top1_hits": 27,
-  "top1_rate_all_predictions": 0.13918,
+  "top1_rate_all_predictions": 0.13846,
   "top3_hits": 65,
-  "top3_rate_all_predictions": 0.33505,
-  "uniform_brier_all": 0.085,
+  "top3_rate_all_predictions": 0.33333,
+  "uniform_brier_all": 0.08499,
   "uniform_brier_on_covered": 0.08182,
-  "uniform_log_loss_all": 5.12741,
+  "uniform_log_loss_all": 5.11292,
   "uniform_log_loss_on_covered": 2.30259
 }
