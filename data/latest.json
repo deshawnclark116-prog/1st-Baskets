@@ -4,8 +4,8 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401910130",
-      "generated_at_utc": "2026-12-17T03:29:34.918549+00:00",
-      "historical_games_available": 1627,
+      "generated_at_utc": "2026-12-17T10:28:19.770864+00:00",
+      "historical_games_available": 1631,
       "lineup_status": "projected",
       "matchup": "POR @ IND",
       "model": "opening-possession-v2-espn",
@@ -109,8 +109,8 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401910131",
-      "generated_at_utc": "2026-12-17T03:29:34.918549+00:00",
-      "historical_games_available": 1627,
+      "generated_at_utc": "2026-12-17T10:28:19.770864+00:00",
+      "historical_games_available": 1631,
       "lineup_status": "projected",
       "matchup": "DAL @ PHI",
       "model": "opening-possession-v2-espn",
@@ -214,8 +214,8 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401910132",
-      "generated_at_utc": "2026-12-17T03:29:34.918549+00:00",
-      "historical_games_available": 1627,
+      "generated_at_utc": "2026-12-17T10:28:19.770864+00:00",
+      "historical_games_available": 1631,
       "lineup_status": "projected",
       "matchup": "ATL @ DEN",
       "model": "opening-possession-v2-espn",
@@ -317,7 +317,7 @@
       "tipoff_utc": "2026-12-18T02:00:00+00:00"
     }
   ],
-  "generated_at_utc": "2026-12-17T03:29:34.918549+00:00",
+  "generated_at_utc": "2026-12-17T10:28:19.770864+00:00",
   "model": "opening-possession-v2-espn",
   "skipped": [],
   "version": "0.1.0"
