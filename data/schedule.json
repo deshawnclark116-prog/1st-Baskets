@@ -25551,20 +25551,6 @@
   },
   {
     "away": {
-      "code": "HOU",
-      "id": "10"
-    },
-    "data_source": "espn_site_v2",
-    "game_id": "401910315",
-    "home": {
-      "code": "BOS",
-      "id": "2"
-    },
-    "status": 1,
-    "tipoff_utc": "2027-01-12T00:30:00+00:00"
-  },
-  {
-    "away": {
       "code": "DEN",
       "id": "7"
     },
@@ -25573,6 +25559,20 @@
     "home": {
       "code": "NY",
       "id": "18"
+    },
+    "status": 1,
+    "tipoff_utc": "2027-01-12T00:00:00+00:00"
+  },
+  {
+    "away": {
+      "code": "HOU",
+      "id": "10"
+    },
+    "data_source": "espn_site_v2",
+    "game_id": "401910315",
+    "home": {
+      "code": "BOS",
+      "id": "2"
     },
     "status": 1,
     "tipoff_utc": "2027-01-12T00:30:00+00:00"
@@ -25589,7 +25589,7 @@
       "id": "16"
     },
     "status": 1,
-    "tipoff_utc": "2027-01-12T01:00:00+00:00"
+    "tipoff_utc": "2027-01-12T02:30:00+00:00"
   },
   {
     "away": {
@@ -25603,7 +25603,7 @@
       "id": "12"
     },
     "status": 1,
-    "tipoff_utc": "2027-01-12T03:00:00+00:00"
+    "tipoff_utc": "2027-01-12T03:30:00+00:00"
   },
   {
     "away": {
