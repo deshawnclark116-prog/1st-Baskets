@@ -491557,5 +491557,887 @@
     ],
     "tip_team_id": null,
     "tipoff_utc": "2026-12-17T02:47:00+00:00"
+  },
+  {
+    "away": {
+      "code": "POR",
+      "id": "22"
+    },
+    "data_source": "espn_site_v2",
+    "early_shots": [
+      {
+        "made": false,
+        "player_id": "4431736",
+        "team_id": "22"
+      },
+      {
+        "made": false,
+        "player_id": "4703889",
+        "team_id": "22"
+      },
+      {
+        "made": true,
+        "player_id": "4279888",
+        "team_id": "22"
+      },
+      {
+        "made": true,
+        "player_id": "4396909",
+        "team_id": "11"
+      },
+      {
+        "made": true,
+        "player_id": "5105565",
+        "team_id": "22"
+      },
+      {
+        "made": false,
+        "player_id": "4395712",
+        "team_id": "11"
+      },
+      {
+        "made": true,
+        "player_id": "3149673",
+        "team_id": "11"
+      },
+      {
+        "made": false,
+        "player_id": "3149673",
+        "team_id": "11"
+      }
+    ],
+    "first_fg": {
+      "player_id": "4279888",
+      "team_id": "22"
+    },
+    "first_shot": {
+      "11": "4396909",
+      "22": "4431736"
+    },
+    "game_id": "401910130",
+    "home": {
+      "code": "IND",
+      "id": "11"
+    },
+    "players": [
+      {
+        "fga": 10,
+        "fgm": 6,
+        "id": "4431736",
+        "minutes": "37",
+        "name": "Toumani Camara",
+        "starter": true,
+        "team_id": "22"
+      },
+      {
+        "fga": 20,
+        "fgm": 8,
+        "id": "4683021",
+        "minutes": "36",
+        "name": "Deni Avdija",
+        "starter": true,
+        "team_id": "22"
+      },
+      {
+        "fga": 7,
+        "fgm": 3,
+        "id": "5105565",
+        "minutes": "30",
+        "name": "Donovan Clingan",
+        "starter": true,
+        "team_id": "22"
+      },
+      {
+        "fga": 17,
+        "fgm": 10,
+        "id": "4279888",
+        "minutes": "36",
+        "name": "Ja Morant",
+        "starter": true,
+        "team_id": "22"
+      },
+      {
+        "fga": 10,
+        "fgm": 4,
+        "id": "4703889",
+        "minutes": "34",
+        "name": "Jayson Kent",
+        "starter": true,
+        "team_id": "22"
+      },
+      {
+        "fga": 6,
+        "fgm": 5,
+        "id": "4066211",
+        "minutes": "15",
+        "name": "Robert Williams III",
+        "starter": false,
+        "team_id": "22"
+      },
+      {
+        "fga": 10,
+        "fgm": 2,
+        "id": "4683678",
+        "minutes": "22",
+        "name": "Scoot Henderson",
+        "starter": false,
+        "team_id": "22"
+      },
+      {
+        "fga": 0,
+        "fgm": 0,
+        "id": "4706557",
+        "minutes": "2",
+        "name": "Chris Youngblood",
+        "starter": false,
+        "team_id": "22"
+      },
+      {
+        "fga": 4,
+        "fgm": 2,
+        "id": "5081727",
+        "minutes": "27",
+        "name": "Sidy Cissoko",
+        "starter": false,
+        "team_id": "22"
+      },
+      {
+        "fga": 0,
+        "fgm": 0,
+        "id": "4593043",
+        "minutes": "0",
+        "name": "John Tonje",
+        "starter": false,
+        "team_id": "22"
+      },
+      {
+        "fga": 0,
+        "fgm": 0,
+        "id": "4066399",
+        "minutes": "0",
+        "name": "Micah Potter",
+        "starter": false,
+        "team_id": "22"
+      },
+      {
+        "fga": 0,
+        "fgm": 0,
+        "id": "4592435",
+        "minutes": "0",
+        "name": "Branden Carlson",
+        "starter": false,
+        "team_id": "22"
+      },
+      {
+        "fga": 0,
+        "fgm": 0,
+        "id": "5217746",
+        "minutes": "0",
+        "name": "Yang Hansen",
+        "starter": false,
+        "team_id": "22"
+      },
+      {
+        "fga": 0,
+        "fgm": 0,
+        "id": "3995",
+        "minutes": "0",
+        "name": "Jrue Holiday",
+        "starter": false,
+        "team_id": "22"
+      },
+      {
+        "fga": 16,
+        "fgm": 7,
+        "id": "3149673",
+        "minutes": "36",
+        "name": "Pascal Siakam",
+        "starter": true,
+        "team_id": "11"
+      },
+      {
+        "fga": 12,
+        "fgm": 7,
+        "id": "4017837",
+        "minutes": "28",
+        "name": "Ivica Zubac",
+        "starter": true,
+        "team_id": "11"
+      },
+      {
+        "fga": 8,
+        "fgm": 2,
+        "id": "4395712",
+        "minutes": "37",
+        "name": "Andrew Nembhard",
+        "starter": true,
+        "team_id": "11"
+      },
+      {
+        "fga": 11,
+        "fgm": 7,
+        "id": "4396909",
+        "minutes": "33",
+        "name": "Aaron Nesmith",
+        "starter": true,
+        "team_id": "11"
+      },
+      {
+        "fga": 0,
+        "fgm": 0,
+        "id": "5105854",
+        "minutes": "6",
+        "name": "Braden Smith",
+        "starter": true,
+        "team_id": "11"
+      },
+      {
+        "fga": 9,
+        "fgm": 3,
+        "id": "4278355",
+        "minutes": "21",
+        "name": "Obi Toppin",
+        "starter": false,
+        "team_id": "11"
+      },
+      {
+        "fga": 6,
+        "fgm": 3,
+        "id": "4398207",
+        "minutes": "27",
+        "name": "Jalen Slawson",
+        "starter": false,
+        "team_id": "11"
+      },
+      {
+        "fga": 0,
+        "fgm": 0,
+        "id": "5106060",
+        "minutes": "1",
+        "name": "Jarace Walker",
+        "starter": false,
+        "team_id": "11"
+      },
+      {
+        "fga": 3,
+        "fgm": 0,
+        "id": "4065731",
+        "minutes": "10",
+        "name": "Jay Huff",
+        "starter": false,
+        "team_id": "11"
+      },
+      {
+        "fga": 6,
+        "fgm": 3,
+        "id": "2530530",
+        "minutes": "16",
+        "name": "T.J. McConnell",
+        "starter": false,
+        "team_id": "11"
+      },
+      {
+        "fga": 11,
+        "fgm": 4,
+        "id": "3133603",
+        "minutes": "24",
+        "name": "Kelly Oubre Jr.",
+        "starter": false,
+        "team_id": "11"
+      },
+      {
+        "fga": 2,
+        "fgm": 1,
+        "id": "4431752",
+        "minutes": "1",
+        "name": "Kobe Brown",
+        "starter": false,
+        "team_id": "11"
+      },
+      {
+        "fga": 0,
+        "fgm": 0,
+        "id": "2580365",
+        "minutes": "0",
+        "name": "Larry Nance Jr.",
+        "starter": false,
+        "team_id": "11"
+      }
+    ],
+    "tip_team_id": null,
+    "tipoff_utc": "2026-12-18T00:00:00+00:00"
+  },
+  {
+    "away": {
+      "code": "DAL",
+      "id": "6"
+    },
+    "data_source": "espn_site_v2",
+    "early_shots": [
+      {
+        "made": true,
+        "player_id": "3917376",
+        "team_id": "20"
+      },
+      {
+        "made": false,
+        "player_id": "5041939",
+        "team_id": "6"
+      },
+      {
+        "made": true,
+        "player_id": "4278049",
+        "team_id": "6"
+      },
+      {
+        "made": false,
+        "player_id": "3917376",
+        "team_id": "20"
+      },
+      {
+        "made": false,
+        "player_id": "5041939",
+        "team_id": "6"
+      },
+      {
+        "made": true,
+        "player_id": "5124612",
+        "team_id": "20"
+      },
+      {
+        "made": true,
+        "player_id": "5124612",
+        "team_id": "20"
+      },
+      {
+        "made": false,
+        "player_id": "3138160",
+        "team_id": "6"
+      }
+    ],
+    "first_fg": {
+      "player_id": "3917376",
+      "team_id": "20"
+    },
+    "first_shot": {
+      "20": "3917376",
+      "6": "5041939"
+    },
+    "game_id": "401910131",
+    "home": {
+      "code": "PHI",
+      "id": "20"
+    },
+    "players": [
+      {
+        "fga": 5,
+        "fgm": 1,
+        "id": "3138160",
+        "minutes": "24",
+        "name": "Caleb Martin",
+        "starter": true,
+        "team_id": "6"
+      },
+      {
+        "fga": 9,
+        "fgm": 8,
+        "id": "4278049",
+        "minutes": "27",
+        "name": "Daniel Gafford",
+        "starter": true,
+        "team_id": "6"
+      },
+      {
+        "fga": 6,
+        "fgm": 1,
+        "id": "4873153",
+        "minutes": "8",
+        "name": "Morez Johnson Jr.",
+        "starter": true,
+        "team_id": "6"
+      },
+      {
+        "fga": 20,
+        "fgm": 7,
+        "id": "5041939",
+        "minutes": "39",
+        "name": "Cooper Flagg",
+        "starter": true,
+        "team_id": "6"
+      },
+      {
+        "fga": 8,
+        "fgm": 4,
+        "id": "5211175",
+        "minutes": "22",
+        "name": "Zaccharie Risacher",
+        "starter": true,
+        "team_id": "6"
+      },
+      {
+        "fga": 12,
+        "fgm": 5,
+        "id": "4278594",
+        "minutes": "25",
+        "name": "Naji Marshall",
+        "starter": false,
+        "team_id": "6"
+      },
+      {
+        "fga": 15,
+        "fgm": 10,
+        "id": "4593125",
+        "minutes": "39",
+        "name": "Santi Aldama",
+        "starter": false,
+        "team_id": "6"
+      },
+      {
+        "fga": 2,
+        "fgm": 1,
+        "id": "4701208",
+        "minutes": "19",
+        "name": "Moussa Cisse",
+        "starter": false,
+        "team_id": "6"
+      },
+      {
+        "fga": 3,
+        "fgm": 0,
+        "id": "4432107",
+        "minutes": "9",
+        "name": "Marcus Sasser",
+        "starter": false,
+        "team_id": "6"
+      },
+      {
+        "fga": 3,
+        "fgm": 1,
+        "id": "4432582",
+        "minutes": "12",
+        "name": "Max Christie",
+        "starter": false,
+        "team_id": "6"
+      },
+      {
+        "fga": 8,
+        "fgm": 4,
+        "id": "4896372",
+        "minutes": "15",
+        "name": "Walter Clayton Jr.",
+        "starter": false,
+        "team_id": "6"
+      },
+      {
+        "fga": 0,
+        "fgm": 0,
+        "id": "5279129",
+        "minutes": "0",
+        "name": "Sergio de Larrea",
+        "starter": false,
+        "team_id": "6"
+      },
+      {
+        "fga": 11,
+        "fgm": 7,
+        "id": "1966",
+        "minutes": "38",
+        "name": "LeBron James",
+        "starter": true,
+        "team_id": "20"
+      },
+      {
+        "fga": 19,
+        "fgm": 11,
+        "id": "3059318",
+        "minutes": "31",
+        "name": "Joel Embiid",
+        "starter": true,
+        "team_id": "20"
+      },
+      {
+        "fga": 11,
+        "fgm": 3,
+        "id": "3917376",
+        "minutes": "25",
+        "name": "Jaylen Brown",
+        "starter": true,
+        "team_id": "20"
+      },
+      {
+        "fga": 16,
+        "fgm": 9,
+        "id": "4431678",
+        "minutes": "33",
+        "name": "Tyrese Maxey",
+        "starter": true,
+        "team_id": "20"
+      },
+      {
+        "fga": 13,
+        "fgm": 6,
+        "id": "5124612",
+        "minutes": "40",
+        "name": "VJ Edgecombe",
+        "starter": true,
+        "team_id": "20"
+      },
+      {
+        "fga": 1,
+        "fgm": 1,
+        "id": "3912848",
+        "minutes": "23",
+        "name": "Dean Wade",
+        "starter": false,
+        "team_id": "20"
+      },
+      {
+        "fga": 3,
+        "fgm": 1,
+        "id": "4870562",
+        "minutes": "18",
+        "name": "Dominick Barlow",
+        "starter": false,
+        "team_id": "20"
+      },
+      {
+        "fga": 0,
+        "fgm": 0,
+        "id": "5105637",
+        "minutes": "4",
+        "name": "Adem Bona",
+        "starter": false,
+        "team_id": "20"
+      },
+      {
+        "fga": 3,
+        "fgm": 0,
+        "id": "2581018",
+        "minutes": "16",
+        "name": "Kentavious Caldwell-Pope",
+        "starter": false,
+        "team_id": "20"
+      },
+      {
+        "fga": 4,
+        "fgm": 1,
+        "id": "4351851",
+        "minutes": "12",
+        "name": "Anfernee Simons",
+        "starter": false,
+        "team_id": "20"
+      },
+      {
+        "fga": 0,
+        "fgm": 0,
+        "id": "4711297",
+        "minutes": "0",
+        "name": "Justin Edwards",
+        "starter": false,
+        "team_id": "20"
+      },
+      {
+        "fga": 0,
+        "fgm": 0,
+        "id": "4873090",
+        "minutes": "0",
+        "name": "Labaron Philon Jr.",
+        "starter": false,
+        "team_id": "20"
+      }
+    ],
+    "tip_team_id": null,
+    "tipoff_utc": "2026-12-18T00:00:00+00:00"
+  },
+  {
+    "away": {
+      "code": "ATL",
+      "id": "1"
+    },
+    "data_source": "espn_site_v2",
+    "early_shots": [
+      {
+        "made": true,
+        "player_id": "3112335",
+        "team_id": "7"
+      },
+      {
+        "made": true,
+        "player_id": "4397020",
+        "team_id": "1"
+      },
+      {
+        "made": true,
+        "player_id": "3936299",
+        "team_id": "7"
+      },
+      {
+        "made": false,
+        "player_id": "4869342",
+        "team_id": "1"
+      },
+      {
+        "made": false,
+        "player_id": "5149077",
+        "team_id": "1"
+      },
+      {
+        "made": true,
+        "player_id": "4698719",
+        "team_id": "7"
+      },
+      {
+        "made": false,
+        "player_id": "5149077",
+        "team_id": "1"
+      },
+      {
+        "made": false,
+        "player_id": "3936299",
+        "team_id": "7"
+      }
+    ],
+    "first_fg": {
+      "player_id": "3112335",
+      "team_id": "7"
+    },
+    "first_shot": {
+      "1": "4397020",
+      "7": "3112335"
+    },
+    "game_id": "401910132",
+    "home": {
+      "code": "DEN",
+      "id": "7"
+    },
+    "players": [
+      {
+        "fga": 17,
+        "fgm": 7,
+        "id": "4431680",
+        "minutes": "29",
+        "name": "Onyeka Okongwu",
+        "starter": true,
+        "team_id": "1"
+      },
+      {
+        "fga": 23,
+        "fgm": 10,
+        "id": "4278039",
+        "minutes": "33",
+        "name": "Nickeil Alexander-Walker",
+        "starter": true,
+        "team_id": "1"
+      },
+      {
+        "fga": 10,
+        "fgm": 3,
+        "id": "4397020",
+        "minutes": "33",
+        "name": "Luguentz Dort",
+        "starter": true,
+        "team_id": "1"
+      },
+      {
+        "fga": 9,
+        "fgm": 5,
+        "id": "4869342",
+        "minutes": "35",
+        "name": "Dyson Daniels",
+        "starter": true,
+        "team_id": "1"
+      },
+      {
+        "fga": 13,
+        "fgm": 8,
+        "id": "5149077",
+        "minutes": "35",
+        "name": "Kingston Flemings",
+        "starter": true,
+        "team_id": "1"
+      },
+      {
+        "fga": 12,
+        "fgm": 5,
+        "id": "4280151",
+        "minutes": "25",
+        "name": "Corey Kispert",
+        "starter": false,
+        "team_id": "1"
+      },
+      {
+        "fga": 6,
+        "fgm": 3,
+        "id": "5106262",
+        "minutes": "20",
+        "name": "Zuby Ejiofor",
+        "starter": false,
+        "team_id": "1"
+      },
+      {
+        "fga": 5,
+        "fgm": 2,
+        "id": "3146557",
+        "minutes": "19",
+        "name": "Jock Landale",
+        "starter": false,
+        "team_id": "1"
+      },
+      {
+        "fga": 3,
+        "fgm": 0,
+        "id": "4397183",
+        "minutes": "11",
+        "name": "Aaron Wiggins",
+        "starter": false,
+        "team_id": "1"
+      },
+      {
+        "fga": 0,
+        "fgm": 0,
+        "id": "2578185",
+        "minutes": "0",
+        "name": "Dorian Finney-Smith",
+        "starter": false,
+        "team_id": "1"
+      },
+      {
+        "fga": 0,
+        "fgm": 0,
+        "id": "4431714",
+        "minutes": "0",
+        "name": "Jalen Wilson",
+        "starter": false,
+        "team_id": "1"
+      },
+      {
+        "fga": 0,
+        "fgm": 0,
+        "id": "4431941",
+        "minutes": "0",
+        "name": "RayJ Dennis",
+        "starter": false,
+        "team_id": "1"
+      },
+      {
+        "fga": 10,
+        "fgm": 3,
+        "id": "3138196",
+        "minutes": "27",
+        "name": "Cameron Johnson",
+        "starter": true,
+        "team_id": "7"
+      },
+      {
+        "fga": 7,
+        "fgm": 5,
+        "id": "4698719",
+        "minutes": "30",
+        "name": "Trevon Brazile",
+        "starter": true,
+        "team_id": "7"
+      },
+      {
+        "fga": 20,
+        "fgm": 12,
+        "id": "3112335",
+        "minutes": "39",
+        "name": "Nikola Jokic",
+        "starter": true,
+        "team_id": "7"
+      },
+      {
+        "fga": 27,
+        "fgm": 11,
+        "id": "3936299",
+        "minutes": "39",
+        "name": "Jamal Murray",
+        "starter": true,
+        "team_id": "7"
+      },
+      {
+        "fga": 6,
+        "fgm": 3,
+        "id": "4431767",
+        "minutes": "33",
+        "name": "Christian Braun",
+        "starter": true,
+        "team_id": "7"
+      },
+      {
+        "fga": 4,
+        "fgm": 3,
+        "id": "4277848",
+        "minutes": "20",
+        "name": "Marvin Bagley III",
+        "starter": false,
+        "team_id": "7"
+      },
+      {
+        "fga": 6,
+        "fgm": 2,
+        "id": "3978",
+        "minutes": "21",
+        "name": "DeMar DeRozan",
+        "starter": false,
+        "team_id": "7"
+      },
+      {
+        "fga": 8,
+        "fgm": 4,
+        "id": "4432181",
+        "minutes": "22",
+        "name": "Julian Strawther",
+        "starter": false,
+        "team_id": "7"
+      },
+      {
+        "fga": 2,
+        "fgm": 0,
+        "id": "4433629",
+        "minutes": "9",
+        "name": "Ryan Nembhard",
+        "starter": false,
+        "team_id": "7"
+      },
+      {
+        "fga": 0,
+        "fgm": 0,
+        "id": "4065813",
+        "minutes": "0",
+        "name": "Alpha Diallo",
+        "starter": false,
+        "team_id": "7"
+      },
+      {
+        "fga": 0,
+        "fgm": 0,
+        "id": "4433607",
+        "minutes": "0",
+        "name": "DaRon Holmes II",
+        "starter": false,
+        "team_id": "7"
+      },
+      {
+        "fga": 0,
+        "fgm": 0,
+        "id": "4565698",
+        "minutes": "0",
+        "name": "Bryce Hopkins",
+        "starter": false,
+        "team_id": "7"
+      },
+      {
+        "fga": 0,
+        "fgm": 0,
+        "id": "3135046",
+        "minutes": "0",
+        "name": "Tyus Jones",
+        "starter": false,
+        "team_id": "7"
+      }
+    ],
+    "tip_team_id": null,
+    "tipoff_utc": "2026-12-18T02:00:00+00:00"
   }
 ]
