@@ -4,7 +4,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401910133",
-      "generated_at_utc": "2026-12-18T06:28:56.587705+00:00",
+      "generated_at_utc": "2026-12-18T13:17:15.638443+00:00",
       "historical_games_available": 1634,
       "lineup_status": "projected",
       "matchup": "OKC @ CHA",
@@ -109,7 +109,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401910135",
-      "generated_at_utc": "2026-12-18T06:28:56.587705+00:00",
+      "generated_at_utc": "2026-12-18T13:17:15.638443+00:00",
       "historical_games_available": 1634,
       "lineup_status": "projected",
       "matchup": "NY @ WSH",
@@ -214,7 +214,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401910139",
-      "generated_at_utc": "2026-12-18T06:28:56.587705+00:00",
+      "generated_at_utc": "2026-12-18T13:17:15.638443+00:00",
       "historical_games_available": 1634,
       "lineup_status": "projected",
       "matchup": "GS @ TOR",
@@ -319,7 +319,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401910136",
-      "generated_at_utc": "2026-12-18T06:28:56.587705+00:00",
+      "generated_at_utc": "2026-12-18T13:17:15.638443+00:00",
       "historical_games_available": 1634,
       "lineup_status": "projected",
       "matchup": "UTAH @ BOS",
@@ -424,7 +424,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401910137",
-      "generated_at_utc": "2026-12-18T06:28:56.587705+00:00",
+      "generated_at_utc": "2026-12-18T13:17:15.638443+00:00",
       "historical_games_available": 1634,
       "lineup_status": "projected",
       "matchup": "ORL @ BKN",
@@ -529,7 +529,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401910138",
-      "generated_at_utc": "2026-12-18T06:28:56.587705+00:00",
+      "generated_at_utc": "2026-12-18T13:17:15.638443+00:00",
       "historical_games_available": 1634,
       "lineup_status": "projected",
       "matchup": "CLE @ DET",
@@ -634,7 +634,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401910134",
-      "generated_at_utc": "2026-12-18T06:28:56.587705+00:00",
+      "generated_at_utc": "2026-12-18T13:17:15.638443+00:00",
       "historical_games_available": 1634,
       "lineup_status": "projected",
       "matchup": "LAC @ MIA",
@@ -739,7 +739,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401910140",
-      "generated_at_utc": "2026-12-18T06:28:56.587705+00:00",
+      "generated_at_utc": "2026-12-18T13:17:15.638443+00:00",
       "historical_games_available": 1634,
       "lineup_status": "projected",
       "matchup": "HOU @ MEM",
@@ -844,7 +844,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401910141",
-      "generated_at_utc": "2026-12-18T06:28:56.587705+00:00",
+      "generated_at_utc": "2026-12-18T13:17:15.638443+00:00",
       "historical_games_available": 1634,
       "lineup_status": "projected",
       "matchup": "PHX @ MIL",
@@ -949,7 +949,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401910142",
-      "generated_at_utc": "2026-12-18T06:28:56.587705+00:00",
+      "generated_at_utc": "2026-12-18T13:17:15.638443+00:00",
       "historical_games_available": 1634,
       "lineup_status": "projected",
       "matchup": "LAL @ MIN",
@@ -1054,7 +1054,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401910143",
-      "generated_at_utc": "2026-12-18T06:28:56.587705+00:00",
+      "generated_at_utc": "2026-12-18T13:17:15.638443+00:00",
       "historical_games_available": 1634,
       "lineup_status": "projected",
       "matchup": "SAC @ NO",
@@ -1159,7 +1159,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401910144",
-      "generated_at_utc": "2026-12-18T06:28:56.587705+00:00",
+      "generated_at_utc": "2026-12-18T13:17:15.638443+00:00",
       "historical_games_available": 1634,
       "lineup_status": "projected",
       "matchup": "CHI @ SA",
@@ -1262,7 +1262,7 @@
       "tipoff_utc": "2026-12-19T01:00:00+00:00"
     }
   ],
-  "generated_at_utc": "2026-12-18T06:28:56.587705+00:00",
+  "generated_at_utc": "2026-12-18T13:17:15.638443+00:00",
   "model": "opening-possession-v2-espn",
   "skipped": [],
   "version": "0.1.0"
