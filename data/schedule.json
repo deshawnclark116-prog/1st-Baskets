@@ -23166,7 +23166,7 @@
       "code": "BKN",
       "id": "17"
     },
-    "status": 1,
+    "status": 2,
     "tipoff_utc": "2026-12-20T20:00:00+00:00"
   },
   {
@@ -23180,7 +23180,7 @@
       "code": "TOR",
       "id": "28"
     },
-    "status": 1,
+    "status": 2,
     "tipoff_utc": "2026-12-20T20:30:00+00:00"
   },
   {
@@ -23194,7 +23194,7 @@
       "code": "MEM",
       "id": "29"
     },
-    "status": 1,
+    "status": 2,
     "tipoff_utc": "2026-12-20T21:00:00+00:00"
   },
   {
@@ -25691,20 +25691,6 @@
   },
   {
     "away": {
-      "code": "ORL",
-      "id": "19"
-    },
-    "data_source": "espn_site_v2",
-    "game_id": "401910325",
-    "home": {
-      "code": "POR",
-      "id": "22"
-    },
-    "status": 1,
-    "tipoff_utc": "2027-01-13T03:00:00+00:00"
-  },
-  {
-    "away": {
       "code": "SAC",
       "id": "23"
     },
@@ -25713,6 +25699,20 @@
     "home": {
       "code": "GS",
       "id": "9"
+    },
+    "status": 1,
+    "tipoff_utc": "2027-01-13T03:00:00+00:00"
+  },
+  {
+    "away": {
+      "code": "ORL",
+      "id": "19"
+    },
+    "data_source": "espn_site_v2",
+    "game_id": "401910325",
+    "home": {
+      "code": "POR",
+      "id": "22"
     },
     "status": 1,
     "tipoff_utc": "2027-01-13T04:00:00+00:00"
