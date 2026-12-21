@@ -1,9 +1,9 @@
 {
   "archive_coverage": 1.0,
-  "created_utc": "2026-12-15T07:41:07.069323+00:00",
-  "finished_games_in_catalog": 1605,
-  "forecastable_games": 1553,
-  "history_games": 1605,
+  "created_utc": "2026-12-21T19:49:30.950943+00:00",
+  "finished_games_in_catalog": 1660,
+  "forecastable_games": 1608,
+  "history_games": 1660,
   "missing_finished_games": 0,
   "note": "Fixed provisional 12% other-scorer bucket is applied equally to ALL methods for comparison; these are not calibrated live probabilities.",
   "production_champion": "opening-possession-v2-espn",
@@ -14,131 +14,131 @@
     "development": {
       "first_fg_empirical": {
         "brier": 0.08275,
-        "lineup_misses": 157,
-        "log_loss": 2.4009,
-        "n": 931,
-        "top1": 0.09237,
-        "top3": 0.26638
+        "lineup_misses": 159,
+        "log_loss": 2.40077,
+        "n": 964,
+        "top1": 0.09336,
+        "top3": 0.26971
       },
       "incumbent": {
-        "brier": 0.08257,
-        "lineup_misses": 157,
-        "log_loss": 2.39887,
-        "n": 931,
-        "top1": 0.10849,
-        "top3": 0.3072
+        "brier": 0.0826,
+        "lineup_misses": 159,
+        "log_loss": 2.39906,
+        "n": 964,
+        "top1": 0.10788,
+        "top3": 0.30913
       },
       "shot_allocation": {
-        "brier": 0.08252,
-        "lineup_misses": 157,
-        "log_loss": 2.39518,
-        "n": 931,
-        "top1": 0.10956,
-        "top3": 0.3072
+        "brier": 0.08255,
+        "lineup_misses": 159,
+        "log_loss": 2.39589,
+        "n": 964,
+        "top1": 0.10892,
+        "top3": 0.30705
       },
       "shot_x_fg": {
-        "brier": 0.08256,
-        "lineup_misses": 157,
-        "log_loss": 2.39632,
-        "n": 931,
-        "top1": 0.10634,
-        "top3": 0.30612
+        "brier": 0.0826,
+        "lineup_misses": 159,
+        "log_loss": 2.39711,
+        "n": 964,
+        "top1": 0.10581,
+        "top3": 0.30394
       },
       "uniform": {
-        "brier": 0.08228,
-        "lineup_misses": 157,
-        "log_loss": 2.37812,
-        "n": 931,
-        "top1": 0.07304,
-        "top3": 0.28142
+        "brier": 0.0823,
+        "lineup_misses": 159,
+        "log_loss": 2.37926,
+        "n": 964,
+        "top1": 0.07158,
+        "top3": 0.27905
       }
     },
     "test": {
       "first_fg_empirical": {
-        "brier": 0.08261,
-        "lineup_misses": 42,
-        "log_loss": 2.39877,
-        "n": 311,
-        "top1": 0.13826,
-        "top3": 0.29582
+        "brier": 0.08251,
+        "lineup_misses": 50,
+        "log_loss": 2.39255,
+        "n": 322,
+        "top1": 0.13975,
+        "top3": 0.29814
       },
       "incumbent": {
-        "brier": 0.08273,
-        "lineup_misses": 42,
-        "log_loss": 2.41191,
-        "n": 311,
-        "top1": 0.11254,
-        "top3": 0.32476
+        "brier": 0.08274,
+        "lineup_misses": 50,
+        "log_loss": 2.4068,
+        "n": 322,
+        "top1": 0.10559,
+        "top3": 0.29503
       },
       "shot_allocation": {
-        "brier": 0.08261,
-        "lineup_misses": 42,
-        "log_loss": 2.40486,
-        "n": 311,
-        "top1": 0.1254,
-        "top3": 0.29582
+        "brier": 0.08262,
+        "lineup_misses": 50,
+        "log_loss": 2.4003,
+        "n": 322,
+        "top1": 0.11801,
+        "top3": 0.27329
       },
       "shot_x_fg": {
-        "brier": 0.08261,
-        "lineup_misses": 42,
-        "log_loss": 2.4056,
-        "n": 311,
-        "top1": 0.12862,
-        "top3": 0.30547
+        "brier": 0.08263,
+        "lineup_misses": 50,
+        "log_loss": 2.4017,
+        "n": 322,
+        "top1": 0.12112,
+        "top3": 0.28882
       },
       "uniform": {
-        "brier": 0.08247,
-        "lineup_misses": 42,
-        "log_loss": 2.38853,
-        "n": 311,
-        "top1": 0.09968,
-        "top3": 0.27653
+        "brier": 0.08235,
+        "lineup_misses": 50,
+        "log_loss": 2.38226,
+        "n": 322,
+        "top1": 0.08385,
+        "top3": 0.25466
       }
     },
     "validation": {
       "first_fg_empirical": {
-        "brier": 0.08266,
-        "lineup_misses": 61,
-        "log_loss": 2.39364,
-        "n": 311,
-        "top1": 0.07717,
-        "top3": 0.2701
+        "brier": 0.08287,
+        "lineup_misses": 59,
+        "log_loss": 2.40605,
+        "n": 322,
+        "top1": 0.07143,
+        "top3": 0.25466
       },
       "incumbent": {
-        "brier": 0.08223,
-        "lineup_misses": 61,
-        "log_loss": 2.36168,
-        "n": 311,
-        "top1": 0.1254,
-        "top3": 0.30225
+        "brier": 0.08248,
+        "lineup_misses": 59,
+        "log_loss": 2.38604,
+        "n": 322,
+        "top1": 0.12733,
+        "top3": 0.31056
       },
       "shot_allocation": {
-        "brier": 0.08242,
-        "lineup_misses": 61,
-        "log_loss": 2.37028,
-        "n": 311,
-        "top1": 0.08682,
-        "top3": 0.28296
+        "brier": 0.08264,
+        "lineup_misses": 59,
+        "log_loss": 2.39233,
+        "n": 322,
+        "top1": 0.09006,
+        "top3": 0.28882
       },
       "shot_x_fg": {
-        "brier": 0.08237,
-        "lineup_misses": 61,
-        "log_loss": 2.36525,
-        "n": 311,
-        "top1": 0.1254,
-        "top3": 0.27653
+        "brier": 0.08256,
+        "lineup_misses": 59,
+        "log_loss": 2.38681,
+        "n": 322,
+        "top1": 0.12733,
+        "top3": 0.28882
       },
       "uniform": {
-        "brier": 0.08212,
-        "lineup_misses": 61,
-        "log_loss": 2.36958,
-        "n": 311,
-        "top1": 0.09003,
-        "top3": 0.24437
+        "brier": 0.08219,
+        "lineup_misses": 59,
+        "log_loss": 2.37359,
+        "n": 322,
+        "top1": 0.09938,
+        "top3": 0.26087
       }
     }
   },
-  "selected_challenger": "shot_x_fg",
+  "selected_challenger": "uniform",
   "selection": "best validation log loss among fixed challenger formulas",
   "split": "chronological 60% development / 20% validation / 20% test",
   "status": "failed_promotion_gate",
