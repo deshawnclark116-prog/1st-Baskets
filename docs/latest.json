@@ -4,7 +4,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401910169",
-      "generated_at_utc": "2026-12-22T06:34:37.524738+00:00",
+      "generated_at_utc": "2026-12-22T14:35:37.482318+00:00",
       "historical_games_available": 1670,
       "lineup_status": "projected",
       "matchup": "TOR @ WSH",
@@ -109,7 +109,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401910170",
-      "generated_at_utc": "2026-12-22T06:34:37.524738+00:00",
+      "generated_at_utc": "2026-12-22T14:35:37.482318+00:00",
       "historical_games_available": 1670,
       "lineup_status": "projected",
       "matchup": "DET @ OKC",
@@ -214,7 +214,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401910171",
-      "generated_at_utc": "2026-12-22T06:34:37.524738+00:00",
+      "generated_at_utc": "2026-12-22T14:35:37.482318+00:00",
       "historical_games_available": 1670,
       "lineup_status": "projected",
       "matchup": "DAL @ GS",
@@ -317,7 +317,7 @@
       "tipoff_utc": "2026-12-23T03:30:00+00:00"
     }
   ],
-  "generated_at_utc": "2026-12-22T06:34:37.524738+00:00",
+  "generated_at_utc": "2026-12-22T14:35:37.482318+00:00",
   "model": "opening-possession-v2-espn",
   "skipped": [],
   "version": "0.1.0"
