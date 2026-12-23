@@ -3,113 +3,8 @@
   "games": [
     {
       "data_source": "espn_site_v2",
-      "game_id": "401910169",
-      "generated_at_utc": "2026-12-22T20:32:22.756759+00:00",
-      "historical_games_available": 1670,
-      "lineup_status": "projected",
-      "matchup": "TOR @ WSH",
-      "model": "opening-possession-v2-espn",
-      "predictions": [
-        {
-          "fg_probability": 0.5119,
-          "id": "3134908",
-          "name": "Jakob Poeltl",
-          "probability": 0.17442,
-          "shot_share": 0.3081,
-          "team": "TOR",
-          "team_id": "28"
-        },
-        {
-          "fg_probability": 0.4304,
-          "id": "4395724",
-          "name": "Immanuel Quickley",
-          "probability": 0.13845,
-          "shot_share": 0.2971,
-          "team": "TOR",
-          "team_id": "28"
-        },
-        {
-          "fg_probability": 0.4897,
-          "id": "6583",
-          "name": "Anthony Davis",
-          "probability": 0.1361,
-          "shot_share": 0.247,
-          "team": "WSH",
-          "team_id": "27"
-        },
-        {
-          "fg_probability": 0.462,
-          "id": "5142718",
-          "name": "AJ Dybantsa",
-          "probability": 0.1275,
-          "shot_share": 0.2465,
-          "team": "WSH",
-          "team_id": "27"
-        },
-        {
-          "fg_probability": 0.4121,
-          "id": "5174563",
-          "name": "Kyshawn George",
-          "probability": 0.09337,
-          "shot_share": 0.2072,
-          "team": "WSH",
-          "team_id": "27"
-        },
-        {
-          "fg_probability": 0.4245,
-          "id": "5160992",
-          "name": "Alex Sarr",
-          "probability": 0.08432,
-          "shot_share": 0.1847,
-          "team": "WSH",
-          "team_id": "27"
-        },
-        {
-          "fg_probability": 0.4591,
-          "id": "4395625",
-          "name": "RJ Barrett",
-          "probability": 0.07595,
-          "shot_share": 0.1455,
-          "team": "TOR",
-          "team_id": "28"
-        },
-        {
-          "fg_probability": 0.4442,
-          "id": "5149115",
-          "name": "Allen Graves",
-          "probability": 0.067,
-          "shot_share": 0.1376,
-          "team": "TOR",
-          "team_id": "28"
-        },
-        {
-          "fg_probability": 0.4228,
-          "id": "4432241",
-          "name": "Jamal Shead",
-          "probability": 0.0529,
-          "shot_share": 0.1117,
-          "team": "TOR",
-          "team_id": "28"
-        },
-        {
-          "fg_probability": 0.4075,
-          "id": "4277905",
-          "name": "Trae Young",
-          "probability": 0.04997,
-          "shot_share": 0.1147,
-          "team": "WSH",
-          "team_id": "27"
-        }
-      ],
-      "quality": "watchlist_only",
-      "simulations": 40000,
-      "tip_home_probability": 0.5,
-      "tipoff_utc": "2026-12-23T00:00:00+00:00"
-    },
-    {
-      "data_source": "espn_site_v2",
       "game_id": "401910170",
-      "generated_at_utc": "2026-12-22T20:32:22.756759+00:00",
+      "generated_at_utc": "2026-12-23T00:43:04.734596+00:00",
       "historical_games_available": 1670,
       "lineup_status": "projected",
       "matchup": "DET @ OKC",
@@ -214,7 +109,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401910171",
-      "generated_at_utc": "2026-12-22T20:32:22.756759+00:00",
+      "generated_at_utc": "2026-12-23T00:43:04.734596+00:00",
       "historical_games_available": 1670,
       "lineup_status": "projected",
       "matchup": "DAL @ GS",
@@ -319,7 +214,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401910172",
-      "generated_at_utc": "2026-12-22T20:32:22.756759+00:00",
+      "generated_at_utc": "2026-12-23T00:43:04.734596+00:00",
       "historical_games_available": 1670,
       "lineup_status": "projected",
       "matchup": "DET @ ATL",
@@ -424,7 +319,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401910173",
-      "generated_at_utc": "2026-12-22T20:32:22.756759+00:00",
+      "generated_at_utc": "2026-12-23T00:43:04.734596+00:00",
       "historical_games_available": 1670,
       "lineup_status": "projected",
       "matchup": "CHA @ ORL",
@@ -529,7 +424,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401910174",
-      "generated_at_utc": "2026-12-22T20:32:22.756759+00:00",
+      "generated_at_utc": "2026-12-23T00:43:04.734596+00:00",
       "historical_games_available": 1670,
       "lineup_status": "projected",
       "matchup": "CLE @ WSH",
@@ -634,7 +529,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401910175",
-      "generated_at_utc": "2026-12-22T20:32:22.756759+00:00",
+      "generated_at_utc": "2026-12-23T00:43:04.734596+00:00",
       "historical_games_available": 1670,
       "lineup_status": "projected",
       "matchup": "POR @ BOS",
@@ -739,7 +634,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401910176",
-      "generated_at_utc": "2026-12-22T20:32:22.756759+00:00",
+      "generated_at_utc": "2026-12-23T00:43:04.734596+00:00",
       "historical_games_available": 1670,
       "lineup_status": "projected",
       "matchup": "SA @ BKN",
@@ -844,7 +739,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401910177",
-      "generated_at_utc": "2026-12-22T20:32:22.756759+00:00",
+      "generated_at_utc": "2026-12-23T00:43:04.734596+00:00",
       "historical_games_available": 1670,
       "lineup_status": "projected",
       "matchup": "CHI @ MIA",
@@ -949,7 +844,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401910178",
-      "generated_at_utc": "2026-12-22T20:32:22.756759+00:00",
+      "generated_at_utc": "2026-12-23T00:43:04.734596+00:00",
       "historical_games_available": 1670,
       "lineup_status": "projected",
       "matchup": "UTAH @ NY",
@@ -1054,7 +949,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401910179",
-      "generated_at_utc": "2026-12-22T20:32:22.756759+00:00",
+      "generated_at_utc": "2026-12-23T00:43:04.734596+00:00",
       "historical_games_available": 1670,
       "lineup_status": "projected",
       "matchup": "HOU @ PHI",
@@ -1159,7 +1054,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401910180",
-      "generated_at_utc": "2026-12-22T20:32:22.756759+00:00",
+      "generated_at_utc": "2026-12-23T00:43:04.734596+00:00",
       "historical_games_available": 1670,
       "lineup_status": "projected",
       "matchup": "TOR @ MEM",
@@ -1264,7 +1159,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401910181",
-      "generated_at_utc": "2026-12-22T20:32:22.756759+00:00",
+      "generated_at_utc": "2026-12-23T00:43:04.734596+00:00",
       "historical_games_available": 1670,
       "lineup_status": "projected",
       "matchup": "MIN @ MIL",
@@ -1369,7 +1264,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401910182",
-      "generated_at_utc": "2026-12-22T20:32:22.756759+00:00",
+      "generated_at_utc": "2026-12-23T00:43:04.734596+00:00",
       "historical_games_available": 1670,
       "lineup_status": "projected",
       "matchup": "OKC @ NO",
@@ -1474,7 +1369,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401910183",
-      "generated_at_utc": "2026-12-22T20:32:22.756759+00:00",
+      "generated_at_utc": "2026-12-23T00:43:04.734596+00:00",
       "historical_games_available": 1670,
       "lineup_status": "projected",
       "matchup": "IND @ PHX",
@@ -1575,9 +1470,324 @@
       "simulations": 40000,
       "tip_home_probability": 0.5,
       "tipoff_utc": "2026-12-24T02:00:00+00:00"
+    },
+    {
+      "data_source": "espn_site_v2",
+      "game_id": "401910184",
+      "generated_at_utc": "2026-12-23T00:43:04.734596+00:00",
+      "historical_games_available": 1670,
+      "lineup_status": "projected",
+      "matchup": "DEN @ LAL",
+      "model": "opening-possession-v2-espn",
+      "predictions": [
+        {
+          "fg_probability": 0.4685,
+          "id": "3945274",
+          "name": "Luka Doncic",
+          "probability": 0.2118,
+          "shot_share": 0.4337,
+          "team": "LAL",
+          "team_id": "13"
+        },
+        {
+          "fg_probability": 0.5197,
+          "id": "3112335",
+          "name": "Nikola Jokic",
+          "probability": 0.17963,
+          "shot_share": 0.3305,
+          "team": "DEN",
+          "team_id": "7"
+        },
+        {
+          "fg_probability": 0.4646,
+          "id": "3138196",
+          "name": "Cameron Johnson",
+          "probability": 0.12853,
+          "shot_share": 0.2579,
+          "team": "DEN",
+          "team_id": "7"
+        },
+        {
+          "fg_probability": 0.4463,
+          "id": "4066457",
+          "name": "Austin Reaves",
+          "probability": 0.11815,
+          "shot_share": 0.2567,
+          "team": "LAL",
+          "team_id": "13"
+        },
+        {
+          "fg_probability": 0.4609,
+          "id": "3936299",
+          "name": "Jamal Murray",
+          "probability": 0.09573,
+          "shot_share": 0.2044,
+          "team": "DEN",
+          "team_id": "7"
+        },
+        {
+          "fg_probability": 0.4953,
+          "id": "4592691",
+          "name": "Jake LaRavia",
+          "probability": 0.09555,
+          "shot_share": 0.1885,
+          "team": "LAL",
+          "team_id": "13"
+        },
+        {
+          "fg_probability": 0.5084,
+          "id": "4431767",
+          "name": "Christian Braun",
+          "probability": 0.08572,
+          "shot_share": 0.1598,
+          "team": "DEN",
+          "team_id": "7"
+        },
+        {
+          "fg_probability": 0.4415,
+          "id": "3907498",
+          "name": "Matisse Thybulle",
+          "probability": 0.03072,
+          "shot_share": 0.0683,
+          "team": "LAL",
+          "team_id": "13"
+        },
+        {
+          "fg_probability": 0.5359,
+          "id": "4433136",
+          "name": "Walker Kessler",
+          "probability": 0.02983,
+          "shot_share": 0.0529,
+          "team": "LAL",
+          "team_id": "13"
+        },
+        {
+          "fg_probability": 0.4831,
+          "id": "4066648",
+          "name": "Rui Hachimura",
+          "probability": 0.02435,
+          "shot_share": 0.0473,
+          "team": "DEN",
+          "team_id": "7"
+        }
+      ],
+      "quality": "watchlist_only",
+      "simulations": 40000,
+      "tip_home_probability": 0.5,
+      "tipoff_utc": "2026-12-24T03:00:00+00:00"
+    },
+    {
+      "data_source": "espn_site_v2",
+      "game_id": "401910185",
+      "generated_at_utc": "2026-12-23T00:43:04.734596+00:00",
+      "historical_games_available": 1670,
+      "lineup_status": "projected",
+      "matchup": "DAL @ SAC",
+      "model": "opening-possession-v2-espn",
+      "predictions": [
+        {
+          "fg_probability": 0.4595,
+          "id": "5041939",
+          "name": "Cooper Flagg",
+          "probability": 0.21505,
+          "shot_share": 0.4372,
+          "team": "DAL",
+          "team_id": "6"
+        },
+        {
+          "fg_probability": 0.4417,
+          "id": "5142620",
+          "name": "Darius Acuff Jr.",
+          "probability": 0.16232,
+          "shot_share": 0.3469,
+          "team": "SAC",
+          "team_id": "23"
+        },
+        {
+          "fg_probability": 0.4926,
+          "id": "3155942",
+          "name": "Domantas Sabonis",
+          "probability": 0.15723,
+          "shot_share": 0.2935,
+          "team": "SAC",
+          "team_id": "23"
+        },
+        {
+          "fg_probability": 0.5353,
+          "id": "4278049",
+          "name": "Daniel Gafford",
+          "probability": 0.12735,
+          "shot_share": 0.2198,
+          "team": "DAL",
+          "team_id": "6"
+        },
+        {
+          "fg_probability": 0.4577,
+          "id": "4065732",
+          "name": "De'Andre Hunter",
+          "probability": 0.079,
+          "shot_share": 0.1604,
+          "team": "SAC",
+          "team_id": "23"
+        },
+        {
+          "fg_probability": 0.4645,
+          "id": "5211175",
+          "name": "Zaccharie Risacher",
+          "probability": 0.07107,
+          "shot_share": 0.1393,
+          "team": "DAL",
+          "team_id": "6"
+        },
+        {
+          "fg_probability": 0.4266,
+          "id": "4431679",
+          "name": "Precious Achiuwa",
+          "probability": 0.06,
+          "shot_share": 0.1324,
+          "team": "SAC",
+          "team_id": "23"
+        },
+        {
+          "fg_probability": 0.4249,
+          "id": "4873153",
+          "name": "Morez Johnson Jr.",
+          "probability": 0.05198,
+          "shot_share": 0.1105,
+          "team": "DAL",
+          "team_id": "6"
+        },
+        {
+          "fg_probability": 0.4414,
+          "id": "3138160",
+          "name": "Caleb Martin",
+          "probability": 0.04378,
+          "shot_share": 0.0932,
+          "team": "DAL",
+          "team_id": "6"
+        },
+        {
+          "fg_probability": 0.4257,
+          "id": "3064440",
+          "name": "Zach LaVine",
+          "probability": 0.03222,
+          "shot_share": 0.0668,
+          "team": "SAC",
+          "team_id": "23"
+        }
+      ],
+      "quality": "watchlist_only",
+      "simulations": 40000,
+      "tip_home_probability": 0.5,
+      "tipoff_utc": "2026-12-24T03:00:00+00:00"
+    },
+    {
+      "data_source": "espn_site_v2",
+      "game_id": "401910186",
+      "generated_at_utc": "2026-12-23T00:43:04.734596+00:00",
+      "historical_games_available": 1670,
+      "lineup_status": "projected",
+      "matchup": "GS @ LAC",
+      "model": "opening-possession-v2-espn",
+      "predictions": [
+        {
+          "fg_probability": 0.4794,
+          "id": "4396907",
+          "name": "Darius Garland",
+          "probability": 0.19315,
+          "shot_share": 0.3565,
+          "team": "LAC",
+          "team_id": "12"
+        },
+        {
+          "fg_probability": 0.4325,
+          "id": "5175737",
+          "name": "Yaxel Lendeborg",
+          "probability": 0.14095,
+          "shot_share": 0.289,
+          "team": "GS",
+          "team_id": "9"
+        },
+        {
+          "fg_probability": 0.4033,
+          "id": "3448",
+          "name": "Brook Lopez",
+          "probability": 0.12435,
+          "shot_share": 0.276,
+          "team": "LAC",
+          "team_id": "12"
+        },
+        {
+          "fg_probability": 0.4358,
+          "id": "4709138",
+          "name": "Brandin Podziemski",
+          "probability": 0.12405,
+          "shot_share": 0.2518,
+          "team": "GS",
+          "team_id": "9"
+        },
+        {
+          "fg_probability": 0.4861,
+          "id": "3975",
+          "name": "Stephen Curry",
+          "probability": 0.1005,
+          "shot_share": 0.1834,
+          "team": "GS",
+          "team_id": "9"
+        },
+        {
+          "fg_probability": 0.4272,
+          "id": "3913176",
+          "name": "Brandon Ingram",
+          "probability": 0.09523,
+          "shot_share": 0.1974,
+          "team": "LAC",
+          "team_id": "12"
+        },
+        {
+          "fg_probability": 0.5067,
+          "id": "4397886",
+          "name": "Charles Bassey",
+          "probability": 0.0779,
+          "shot_share": 0.1321,
+          "team": "GS",
+          "team_id": "9"
+        },
+        {
+          "fg_probability": 0.4192,
+          "id": "4997536",
+          "name": "Gui Santos",
+          "probability": 0.06753,
+          "shot_share": 0.1436,
+          "team": "GS",
+          "team_id": "9"
+        },
+        {
+          "fg_probability": 0.4266,
+          "id": "4702352",
+          "name": "Kobe Sanders",
+          "probability": 0.04665,
+          "shot_share": 0.0977,
+          "team": "LAC",
+          "team_id": "12"
+        },
+        {
+          "fg_probability": 0.3717,
+          "id": "5254165",
+          "name": "Keaton Wagler",
+          "probability": 0.0297,
+          "shot_share": 0.0725,
+          "team": "LAC",
+          "team_id": "12"
+        }
+      ],
+      "quality": "watchlist_only",
+      "simulations": 40000,
+      "tip_home_probability": 0.5,
+      "tipoff_utc": "2026-12-24T03:30:00+00:00"
     }
   ],
-  "generated_at_utc": "2026-12-22T20:32:22.756759+00:00",
+  "generated_at_utc": "2026-12-23T00:43:04.734596+00:00",
   "model": "opening-possession-v2-espn",
   "skipped": [],
   "version": "0.1.0"
