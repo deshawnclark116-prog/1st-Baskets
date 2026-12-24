@@ -1,7 +1,218 @@
 {
   "disclaimer": "Unvalidated research probabilities; not guaranteed or calibrated betting edges.",
-  "games": [],
-  "generated_at_utc": "2026-12-24T07:49:38.557824+00:00",
+  "games": [
+    {
+      "data_source": "espn_site_v2",
+      "game_id": "401909097",
+      "generated_at_utc": "2026-12-24T15:38:18.001041+00:00",
+      "historical_games_available": 1688,
+      "lineup_status": "projected",
+      "matchup": "SA @ NY",
+      "model": "opening-possession-v2-espn",
+      "predictions": [
+        {
+          "fg_probability": 0.4482,
+          "id": "3934672",
+          "name": "Jalen Brunson",
+          "probability": 0.1696,
+          "shot_share": 0.3346,
+          "team": "NY",
+          "team_id": "18"
+        },
+        {
+          "fg_probability": 0.4716,
+          "id": "5104157",
+          "name": "Victor Wembanyama",
+          "probability": 0.15315,
+          "shot_share": 0.3024,
+          "team": "SA",
+          "team_id": "24"
+        },
+        {
+          "fg_probability": 0.5172,
+          "id": "3136195",
+          "name": "Karl-Anthony Towns",
+          "probability": 0.12962,
+          "shot_share": 0.2267,
+          "team": "NY",
+          "team_id": "18"
+        },
+        {
+          "fg_probability": 0.4216,
+          "id": "4845367",
+          "name": "Stephon Castle",
+          "probability": 0.1266,
+          "shot_share": 0.2705,
+          "team": "SA",
+          "team_id": "24"
+        },
+        {
+          "fg_probability": 0.4727,
+          "id": "3147657",
+          "name": "Mikal Bridges",
+          "probability": 0.11805,
+          "shot_share": 0.2247,
+          "team": "NY",
+          "team_id": "18"
+        },
+        {
+          "fg_probability": 0.4064,
+          "id": "4395630",
+          "name": "Devin Vassell",
+          "probability": 0.1019,
+          "shot_share": 0.2244,
+          "team": "SA",
+          "team_id": "24"
+        },
+        {
+          "fg_probability": 0.4353,
+          "id": "5037871",
+          "name": "Dylan Harper",
+          "probability": 0.06227,
+          "shot_share": 0.1274,
+          "team": "SA",
+          "team_id": "24"
+        },
+        {
+          "fg_probability": 0.4522,
+          "id": "3934719",
+          "name": "OG Anunoby",
+          "probability": 0.05325,
+          "shot_share": 0.0996,
+          "team": "NY",
+          "team_id": "18"
+        },
+        {
+          "fg_probability": 0.3854,
+          "id": "3062679",
+          "name": "Josh Hart",
+          "probability": 0.05085,
+          "shot_share": 0.1145,
+          "team": "NY",
+          "team_id": "18"
+        },
+        {
+          "fg_probability": 0.3952,
+          "id": "4592479",
+          "name": "Julian Champagnie",
+          "probability": 0.0347,
+          "shot_share": 0.0753,
+          "team": "SA",
+          "team_id": "24"
+        }
+      ],
+      "quality": "watchlist_only",
+      "simulations": 40000,
+      "tip_home_probability": 0.5,
+      "tipoff_utc": "2026-12-25T17:00:00+00:00"
+    },
+    {
+      "data_source": "espn_site_v2",
+      "game_id": "401909098",
+      "generated_at_utc": "2026-12-24T15:38:18.001041+00:00",
+      "historical_games_available": 1688,
+      "lineup_status": "projected",
+      "matchup": "MIA @ BOS",
+      "model": "opening-possession-v2-espn",
+      "predictions": [
+        {
+          "fg_probability": 0.4856,
+          "id": "4066261",
+          "name": "Bam Adebayo",
+          "probability": 0.17047,
+          "shot_share": 0.3129,
+          "team": "MIA",
+          "team_id": "14"
+        },
+        {
+          "fg_probability": 0.4422,
+          "id": "6475",
+          "name": "Klay Thompson",
+          "probability": 0.15987,
+          "shot_share": 0.3227,
+          "team": "MIA",
+          "team_id": "14"
+        },
+        {
+          "fg_probability": 0.4234,
+          "id": "4251",
+          "name": "Paul George",
+          "probability": 0.14965,
+          "shot_share": 0.3263,
+          "team": "BOS",
+          "team_id": "2"
+        },
+        {
+          "fg_probability": 0.4323,
+          "id": "4065648",
+          "name": "Jayson Tatum",
+          "probability": 0.1188,
+          "shot_share": 0.2528,
+          "team": "BOS",
+          "team_id": "2"
+        },
+        {
+          "fg_probability": 0.5359,
+          "id": "3032977",
+          "name": "Giannis Antetokounmpo",
+          "probability": 0.10218,
+          "shot_share": 0.1698,
+          "team": "MIA",
+          "team_id": "14"
+        },
+        {
+          "fg_probability": 0.4241,
+          "id": "3078576",
+          "name": "Derrick White",
+          "probability": 0.08123,
+          "shot_share": 0.1765,
+          "team": "BOS",
+          "team_id": "2"
+        },
+        {
+          "fg_probability": 0.4161,
+          "id": "4683689",
+          "name": "Jordan Walsh",
+          "probability": 0.0736,
+          "shot_share": 0.1583,
+          "team": "BOS",
+          "team_id": "2"
+        },
+        {
+          "fg_probability": 0.449,
+          "id": "4278053",
+          "name": "Davion Mitchell",
+          "probability": 0.0687,
+          "shot_share": 0.1379,
+          "team": "MIA",
+          "team_id": "14"
+        },
+        {
+          "fg_probability": 0.4867,
+          "id": "4397424",
+          "name": "Neemias Queta",
+          "probability": 0.04607,
+          "shot_share": 0.0861,
+          "team": "BOS",
+          "team_id": "2"
+        },
+        {
+          "fg_probability": 0.501,
+          "id": "4601025",
+          "name": "Pelle Larsson",
+          "probability": 0.02942,
+          "shot_share": 0.0567,
+          "team": "MIA",
+          "team_id": "14"
+        }
+      ],
+      "quality": "watchlist_only",
+      "simulations": 40000,
+      "tip_home_probability": 0.5,
+      "tipoff_utc": "2026-12-25T19:30:00+00:00"
+    }
+  ],
+  "generated_at_utc": "2026-12-24T15:38:18.001041+00:00",
   "model": "opening-possession-v2-espn",
   "skipped": [],
   "version": "0.1.0"
