@@ -4,7 +4,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401909097",
-      "generated_at_utc": "2026-12-25T01:43:39.656076+00:00",
+      "generated_at_utc": "2026-12-25T08:53:56.278593+00:00",
       "historical_games_available": 1688,
       "lineup_status": "projected",
       "matchup": "SA @ NY",
@@ -109,7 +109,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401909098",
-      "generated_at_utc": "2026-12-25T01:43:39.656076+00:00",
+      "generated_at_utc": "2026-12-25T08:53:56.278593+00:00",
       "historical_games_available": 1688,
       "lineup_status": "projected",
       "matchup": "MIA @ BOS",
@@ -214,7 +214,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401909099",
-      "generated_at_utc": "2026-12-25T01:43:39.656076+00:00",
+      "generated_at_utc": "2026-12-25T08:53:56.278593+00:00",
       "historical_games_available": 1688,
       "lineup_status": "projected",
       "matchup": "PHI @ LAL",
@@ -319,7 +319,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401909100",
-      "generated_at_utc": "2026-12-25T01:43:39.656076+00:00",
+      "generated_at_utc": "2026-12-25T08:53:56.278593+00:00",
       "historical_games_available": 1688,
       "lineup_status": "projected",
       "matchup": "OKC @ MIN",
@@ -424,7 +424,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401909101",
-      "generated_at_utc": "2026-12-25T01:43:39.656076+00:00",
+      "generated_at_utc": "2026-12-25T08:53:56.278593+00:00",
       "historical_games_available": 1688,
       "lineup_status": "projected",
       "matchup": "DEN @ GS",
@@ -527,7 +527,7 @@
       "tipoff_utc": "2026-12-26T03:30:00+00:00"
     }
   ],
-  "generated_at_utc": "2026-12-25T01:43:39.656076+00:00",
+  "generated_at_utc": "2026-12-25T08:53:56.278593+00:00",
   "model": "opening-possession-v2-espn",
   "skipped": [],
   "version": "0.1.0"
