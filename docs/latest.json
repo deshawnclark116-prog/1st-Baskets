@@ -4,7 +4,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401910187",
-      "generated_at_utc": "2026-12-26T08:31:46.809761+00:00",
+      "generated_at_utc": "2026-12-26T15:13:38.859394+00:00",
       "historical_games_available": 1693,
       "lineup_status": "projected",
       "matchup": "POR @ WSH",
@@ -109,7 +109,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401910188",
-      "generated_at_utc": "2026-12-26T08:31:46.809761+00:00",
+      "generated_at_utc": "2026-12-26T15:13:38.859394+00:00",
       "historical_games_available": 1693,
       "lineup_status": "projected",
       "matchup": "CHA @ ATL",
@@ -214,7 +214,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401910189",
-      "generated_at_utc": "2026-12-26T08:31:46.809761+00:00",
+      "generated_at_utc": "2026-12-26T15:13:38.859394+00:00",
       "historical_games_available": 1693,
       "lineup_status": "projected",
       "matchup": "IND @ UTAH",
@@ -319,7 +319,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401910190",
-      "generated_at_utc": "2026-12-26T08:31:46.809761+00:00",
+      "generated_at_utc": "2026-12-26T15:13:38.859394+00:00",
       "historical_games_available": 1693,
       "lineup_status": "projected",
       "matchup": "NO @ BKN",
@@ -424,7 +424,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401910191",
-      "generated_at_utc": "2026-12-26T08:31:46.809761+00:00",
+      "generated_at_utc": "2026-12-26T15:13:38.859394+00:00",
       "historical_games_available": 1693,
       "lineup_status": "projected",
       "matchup": "TOR @ ORL",
@@ -529,7 +529,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401910192",
-      "generated_at_utc": "2026-12-26T08:31:46.809761+00:00",
+      "generated_at_utc": "2026-12-26T15:13:38.859394+00:00",
       "historical_games_available": 1693,
       "lineup_status": "projected",
       "matchup": "DET @ CHI",
@@ -634,7 +634,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401910193",
-      "generated_at_utc": "2026-12-26T08:31:46.809761+00:00",
+      "generated_at_utc": "2026-12-26T15:13:38.859394+00:00",
       "historical_games_available": 1693,
       "lineup_status": "projected",
       "matchup": "PHX @ DAL",
@@ -739,7 +739,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401910194",
-      "generated_at_utc": "2026-12-26T08:31:46.809761+00:00",
+      "generated_at_utc": "2026-12-26T15:13:38.859394+00:00",
       "historical_games_available": 1693,
       "lineup_status": "projected",
       "matchup": "MEM @ LAC",
@@ -840,9 +840,114 @@
       "simulations": 40000,
       "tip_home_probability": 0.5,
       "tipoff_utc": "2026-12-27T03:30:00+00:00"
+    },
+    {
+      "data_source": "espn_site_v2",
+      "game_id": "401910195",
+      "generated_at_utc": "2026-12-26T15:13:38.859394+00:00",
+      "historical_games_available": 1693,
+      "lineup_status": "projected",
+      "matchup": "OKC @ HOU",
+      "model": "opening-possession-v2-espn",
+      "predictions": [
+        {
+          "fg_probability": 0.4801,
+          "id": "4278073",
+          "name": "Shai Gilgeous-Alexander",
+          "probability": 0.16515,
+          "shot_share": 0.3252,
+          "team": "OKC",
+          "team_id": "25"
+        },
+        {
+          "fg_probability": 0.5068,
+          "id": "3202",
+          "name": "Kevin Durant",
+          "probability": 0.1486,
+          "shot_share": 0.2787,
+          "team": "HOU",
+          "team_id": "10"
+        },
+        {
+          "fg_probability": 0.4871,
+          "id": "4871144",
+          "name": "Alperen Sengun",
+          "probability": 0.14827,
+          "shot_share": 0.2887,
+          "team": "HOU",
+          "team_id": "10"
+        },
+        {
+          "fg_probability": 0.4591,
+          "id": "4683778",
+          "name": "Jared McCain",
+          "probability": 0.11815,
+          "shot_share": 0.2377,
+          "team": "OKC",
+          "team_id": "25"
+        },
+        {
+          "fg_probability": 0.5338,
+          "id": "4684740",
+          "name": "Amen Thompson",
+          "probability": 0.08955,
+          "shot_share": 0.1572,
+          "team": "HOU",
+          "team_id": "10"
+        },
+        {
+          "fg_probability": 0.5066,
+          "id": "4222252",
+          "name": "Isaiah Hartenstein",
+          "probability": 0.0822,
+          "shot_share": 0.1563,
+          "team": "OKC",
+          "team_id": "25"
+        },
+        {
+          "fg_probability": 0.4073,
+          "id": "5241364",
+          "name": "Bennett Stirtz",
+          "probability": 0.07535,
+          "shot_share": 0.1747,
+          "team": "OKC",
+          "team_id": "25"
+        },
+        {
+          "fg_probability": 0.4557,
+          "id": "4432639",
+          "name": "Jabari Smith Jr.",
+          "probability": 0.06557,
+          "shot_share": 0.1338,
+          "team": "HOU",
+          "team_id": "10"
+        },
+        {
+          "fg_probability": 0.3753,
+          "id": "2991230",
+          "name": "Fred VanVleet",
+          "probability": 0.0566,
+          "shot_share": 0.1416,
+          "team": "HOU",
+          "team_id": "10"
+        },
+        {
+          "fg_probability": 0.4453,
+          "id": "3133626",
+          "name": "Kenrich Williams",
+          "probability": 0.05055,
+          "shot_share": 0.1062,
+          "team": "OKC",
+          "team_id": "25"
+        }
+      ],
+      "quality": "watchlist_only",
+      "simulations": 40000,
+      "tip_home_probability": 0.5,
+      "tipoff_utc": "2026-12-27T20:30:00+00:00"
     }
   ],
-  "generated_at_utc": "2026-12-26T08:31:46.809761+00:00",
+  "generated_at_utc": "2026-12-26T15:13:38.859394+00:00",
   "model": "opening-possession-v2-espn",
   "skipped": [],
   "version": "0.1.0"
