@@ -1,11 +1,11 @@
 {
-  "eligible_predictions": 290,
-  "generated_at_utc": "2026-12-28T20:45:13.003277+00:00",
+  "eligible_predictions": 291,
+  "generated_at_utc": "2026-12-29T03:37:08.996845+00:00",
   "graded_predictions": 245,
-  "lineup_misses": 45,
-  "mean_brier_all": 0.08529,
+  "lineup_misses": 46,
+  "mean_brier_all": 0.08535,
   "mean_brier_on_covered": 0.08224,
-  "mean_log_loss_all": 4.82709,
+  "mean_log_loss_all": 4.8738,
   "mean_log_loss_on_covered": 2.3303,
   "model": "opening-possession-v2-espn",
   "rows": [
@@ -4897,6 +4897,22 @@
       "uniform_log_loss_all": 2.3025850929940455
     },
     {
+      "brier_all": 0.10173106423636363,
+      "first_scorer": "3134908",
+      "game_id": "401910207",
+      "graded": false,
+      "lineup_miss": true,
+      "lineup_status": "projected",
+      "log_loss_all": 18.420680743952367,
+      "reason": "actual_scorer_not_in_predicted_lineup",
+      "tipoff_utc": "2026-12-29T00:30:00+00:00",
+      "top1": 0,
+      "top3": 0,
+      "top_prediction": "Jeremiah Fears",
+      "uniform_brier_all": 0.1,
+      "uniform_log_loss_all": 18.420680743952367
+    },
+    {
       "brier": 0.08943997073636364,
       "brier_all": 0.08943997073636364,
       "first_scorer": "4431680",
@@ -5387,11 +5403,11 @@
   ],
   "scope": "latest genuine pre-tip snapshot per game (no hindsight)",
   "top1_hits": 36,
-  "top1_rate_all_predictions": 0.12414,
+  "top1_rate_all_predictions": 0.12371,
   "top3_hits": 87,
-  "top3_rate_all_predictions": 0.3,
-  "uniform_brier_all": 0.08464,
+  "top3_rate_all_predictions": 0.29897,
+  "uniform_brier_all": 0.08469,
   "uniform_brier_on_covered": 0.08182,
-  "uniform_log_loss_all": 4.80367,
+  "uniform_log_loss_all": 4.85046,
   "uniform_log_loss_on_covered": 2.30259
 }
