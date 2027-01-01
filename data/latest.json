@@ -4,7 +4,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401910235",
-      "generated_at_utc": "2027-01-01T06:37:13.256852+00:00",
+      "generated_at_utc": "2027-01-01T15:23:15.908065+00:00",
       "historical_games_available": 1741,
       "lineup_status": "projected",
       "matchup": "SA @ WSH",
@@ -109,7 +109,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401910236",
-      "generated_at_utc": "2027-01-01T06:37:13.256852+00:00",
+      "generated_at_utc": "2027-01-01T15:23:15.908065+00:00",
       "historical_games_available": 1741,
       "lineup_status": "projected",
       "matchup": "ORL @ DET",
@@ -214,7 +214,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401910237",
-      "generated_at_utc": "2027-01-01T06:37:13.256852+00:00",
+      "generated_at_utc": "2027-01-01T15:23:15.908065+00:00",
       "historical_games_available": 1741,
       "lineup_status": "projected",
       "matchup": "LAC @ TOR",
@@ -319,7 +319,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401910238",
-      "generated_at_utc": "2027-01-01T06:37:13.256852+00:00",
+      "generated_at_utc": "2027-01-01T15:23:15.908065+00:00",
       "historical_games_available": 1741,
       "lineup_status": "projected",
       "matchup": "PHI @ MIL",
@@ -424,7 +424,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401910239",
-      "generated_at_utc": "2027-01-01T06:37:13.256852+00:00",
+      "generated_at_utc": "2027-01-01T15:23:15.908065+00:00",
       "historical_games_available": 1741,
       "lineup_status": "projected",
       "matchup": "DAL @ HOU",
@@ -529,7 +529,7 @@
     {
       "data_source": "espn_site_v2",
       "game_id": "401910240",
-      "generated_at_utc": "2027-01-01T06:37:13.256852+00:00",
+      "generated_at_utc": "2027-01-01T15:23:15.908065+00:00",
       "historical_games_available": 1741,
       "lineup_status": "projected",
       "matchup": "BOS @ UTAH",
@@ -630,9 +630,114 @@
       "simulations": 40000,
       "tip_home_probability": 0.5,
       "tipoff_utc": "2027-01-02T02:30:00+00:00"
+    },
+    {
+      "data_source": "espn_site_v2",
+      "game_id": "401910241",
+      "generated_at_utc": "2027-01-01T15:23:15.908065+00:00",
+      "historical_games_available": 1741,
+      "lineup_status": "projected",
+      "matchup": "CLE @ CHA",
+      "model": "opening-possession-v2-espn",
+      "predictions": [
+        {
+          "fg_probability": 0.427,
+          "id": "4433287",
+          "name": "Brandon Miller",
+          "probability": 0.15088,
+          "shot_share": 0.3238,
+          "team": "CHA",
+          "team_id": "30"
+        },
+        {
+          "fg_probability": 0.4693,
+          "id": "4432158",
+          "name": "Evan Mobley",
+          "probability": 0.1384,
+          "shot_share": 0.2716,
+          "team": "CLE",
+          "team_id": "5"
+        },
+        {
+          "fg_probability": 0.4508,
+          "id": "3135045",
+          "name": "Grayson Allen",
+          "probability": 0.12435,
+          "shot_share": 0.2508,
+          "team": "CHA",
+          "team_id": "30"
+        },
+        {
+          "fg_probability": 0.4978,
+          "id": "3908809",
+          "name": "Donovan Mitchell",
+          "probability": 0.12408,
+          "shot_share": 0.2315,
+          "team": "CLE",
+          "team_id": "5"
+        },
+        {
+          "fg_probability": 0.5339,
+          "id": "4066328",
+          "name": "Jarrett Allen",
+          "probability": 0.121,
+          "shot_share": 0.2104,
+          "team": "CLE",
+          "team_id": "5"
+        },
+        {
+          "fg_probability": 0.3874,
+          "id": "4396971",
+          "name": "Naz Reid",
+          "probability": 0.09377,
+          "shot_share": 0.2203,
+          "team": "CHA",
+          "team_id": "30"
+        },
+        {
+          "fg_probability": 0.4197,
+          "id": "3992",
+          "name": "James Harden",
+          "probability": 0.0861,
+          "shot_share": 0.1859,
+          "team": "CLE",
+          "team_id": "5"
+        },
+        {
+          "fg_probability": 0.4794,
+          "id": "4433249",
+          "name": "Moussa Diabate",
+          "probability": 0.06613,
+          "shot_share": 0.1312,
+          "team": "CHA",
+          "team_id": "30"
+        },
+        {
+          "fg_probability": 0.5122,
+          "id": "4066757",
+          "name": "Sam Merrill",
+          "probability": 0.05622,
+          "shot_share": 0.1006,
+          "team": "CLE",
+          "team_id": "5"
+        },
+        {
+          "fg_probability": 0.4934,
+          "id": "3032979",
+          "name": "Dennis Schroder",
+          "probability": 0.03907,
+          "shot_share": 0.0739,
+          "team": "CHA",
+          "team_id": "30"
+        }
+      ],
+      "quality": "watchlist_only",
+      "simulations": 40000,
+      "tip_home_probability": 0.5,
+      "tipoff_utc": "2027-01-02T18:00:00+00:00"
     }
   ],
-  "generated_at_utc": "2027-01-01T06:37:13.256852+00:00",
+  "generated_at_utc": "2027-01-01T15:23:15.908065+00:00",
   "model": "opening-possession-v2-espn",
   "skipped": [],
   "version": "0.1.0"
